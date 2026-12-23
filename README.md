@@ -7,7 +7,7 @@ The player screen itself is in Hungarian. This repository documentation is in En
 
 Edited and verified with Cursor.
 
-![Music Player on the JC8012 panel](kepek/music-player.jpg)
+![Music Player on the JC8012 panel](kepek/music-player.png)
 
 ![Factory phone menu](kepek/phone-menu.jpg)
 
