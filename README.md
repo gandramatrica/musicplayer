@@ -1,63 +1,68 @@
-# JC8012 zenelejatszo
+# JC8012 Music Player
 
-Ez a Guition / JC8012P4A1 (ESP32-P4 + ESP32-C6) gyari telefonos menujen alapulo zenelejatszo.
-A gyari kepernyo megmaradt, a Music Player pedig az SD-kartyan levo MP3 fajlokat jatsza le, demo dalok nelkul.
+This is a music player for the Guition / JC8012P4A1 board (ESP32-P4 + ESP32-C6).
+It keeps the factory phone menu. Music Player plays MP3 files from the SD card, with no demo songs.
 
-## Hardver
+The player screen itself is in Hungarian. This repository documentation is in English.
 
-- Lap: JC8012P4A1, ESP32-P4, ESP32-C6
-- Kijelzo: JD9365, 800x1280, regi panel init
-- Erintes: GSL3680
+## Hardware
+
+- Board: JC8012P4A1, ESP32-P4, ESP32-C6
+- Display: JD9365, 800x1280, old panel init
+- Touch: GSL3680
 - SD: SDMMC slot 0, `/sdcard`
-- Hang: a lap sajat kodekje, MP3 Helix dekoderrel
-- Bluetooth: Classic / Soft-BR az ESP32-C6-on, ESP-Hosted SDIO-n
+- Audio: onboard codec, Helix MP3 decoder
+- Bluetooth: Classic / Soft-BR on the ESP32-C6, over ESP-Hosted SDIO
 
-## Mit tud
+## Features
 
-- A gyari telefonos menu megmarad
-- A Music Player az SD kartya MP3 fajljait listazza, mappankent
-- A mappak gorgeteskor a helyukon maradnak
-- Lepteteskor a jatszott szam a lista kozepere kerul
-- Kereses, keveres, ismetles, tekeres
-- Bluetooth a Music Playeren belul: parositas, utolso eszkoz megjegyzese, tavvezerlo, hangero
-- 60 masodperc tetlenseg utan a kepernyo elalszik, erintesre felebred
+- Factory phone menu stays in place
+- Music Player lists SD-card MP3 files by folder
+- Folder tiles stay in place while the song list scrolls
+- Skipping a track centers the current song in the list
+- Search, shuffle, repeat, and seek
+- Bluetooth inside Music Player: pairing, last device memory, remote control, volume
+- The screen sleeps after 60 seconds of inactivity and wakes on touch
 
-A Bluetooth a Music Playeren belul van. A Settings menu Bluetooth kapcsoloja ettol kulon ut.
+Bluetooth is inside Music Player. The Bluetooth switch in Settings is a separate path.
 
-## Mappak
+## Folders
 
-- `forras/` a fordithato projekt, Bluetooth koddal egyutt
-- `firmware/` a kesz feltoltheto kepek
-- `gyari/` az eredeti gyari firmware
-- `hardver/` a lap rajzai es leirasai
-- `OLVASS_EL.txt` rovid magyar leiras
+- `forras/` buildable project, including the Bluetooth code
+- `firmware/` ready-to-flash images
+- `gyari/` original factory firmware
+- `hardver/` board drawings and manuals
+- `OLVASS_EL.txt` short notes for this snapshot
 
-## Gyors feltoltes
+## Quick flash
 
-A kesz alkalmazas: `firmware/esp_brookesia_demo.bin`
+Ready application: `firmware/esp_brookesia_demo.bin`
 
 ```text
 python -m esptool --chip esp32p4 --port COM11 --baud 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 16MB 0x10000 firmware/esp_brookesia_demo.bin
 ```
 
-Windowson a `FELTOLTES.bat COM11` ugyanezt csinalja. Az SD-kartyat ne formazd.
+On Windows, `FELTOLTES.bat COM11` does the same. Do not format the SD card.
 
-## Forditas
+A ready release is also published here:
+https://github.com/gandramatrica/musicplayer/releases/tag/v1.0.0
 
-A projekt a `forras` mappaban van. Kornyezet: PlatformIO, pioarduino, ESP-IDF 5.5.4, kornyezet neve `jc8012-factory`.
+## Build
+
+The project is in the `forras` folder. Environment: PlatformIO, pioarduino, ESP-IDF 5.5.4, environment name `jc8012-factory`.
 
 ```text
 pio run -e jc8012-factory
 ```
 
-Ha a `pio run` Windowson a hianyzo SCons miatt megall, a mar lekonfiguralt build Ninja-val is elkeszitheto:
+If `pio run` stops on Windows because SCons is missing, an already configured build can be made with Ninja:
 
 ```text
 ninja gen_project_binary
 ```
 
-## Licenc
+## License
 
-A sajat modositasok Apache-2.0 alatt hasznalhatok, ugyanugy, mint a gyari ESP-Brookesia pelda.
-A `forras/third_party/esp32-p4-c6-le-audio` konyvtar az ernimen7/esp32-p4-c6-le-audio projektbol szarmazik, MIT licenccel.
-A gyari Brookesia / BSP kod Espressif Apache-2.0 licencu.
+The local changes can be used under Apache-2.0, the same as the factory ESP-Brookesia example.
+`forras/third_party/esp32-p4-c6-le-audio` comes from the ernimen7/esp32-p4-c6-le-audio project, under the MIT license.
+The factory Brookesia / BSP code is Espressif Apache-2.0.

@@ -1,58 +1,59 @@
-JC8012 zenelejatszo teljes mentes
-Datum: 2026-12-23
-Allapot: a keszuleken futo, ellenorzott lejatszo
+JC8012 Music Player full snapshot
+Date: 2026-12-23
+Status: checked player running on the device
 
-Ez a mappa a most mukodo JC8012P4 zenelejatszo teljes mentese.
-A gyari telefonos menu megmaradt. A Music Player az SD-kartya MP3 fajljait jatsza, demo dalok nelkul.
+This folder is the complete snapshot of the working JC8012P4 music player.
+The factory phone menu remains. Music Player plays MP3 files from the SD card, with no demo songs.
+The player screen is in Hungarian. These notes are in English.
 
-Mit tud most
-- SD MP3 lista mappakkal, keresessel, keveressel, ismetlessel
-- A mappak gorgeteskor a helyukon maradnak
-- Lepteteskor a jatszott szam a lista kozepere kerul
-- Bluetooth a Music Playeren belul: parositas, utolso eszkoz megjegyzese, tavvezerlo, hangerő
-- 60 masodperc utan a kepernyo elalszik, erintesre felebred
+What it does now
+- SD MP3 list with folders, search, shuffle, and repeat
+- Folder tiles stay in place while scrolling
+- Skipping a track centers the current song in the list
+- Bluetooth inside Music Player: pairing, last device memory, remote control, volume
+- The screen sleeps after 60 seconds and wakes on touch
 
-Mappak
-- forras\          a teljes fordithato projekt, Bluetooth koddal egyutt
-- firmware\        a keszulekre feltoltott kesz kepek
-- gyari\           az eredeti gyari firmware
-- hardver\         a lap rajzai es leirasai
-- eszkozok\        soros naploolvaso szkriptek
-- naplo\           az utolso sikeres indulas naploja
+Folders
+- forras\          complete buildable project, including Bluetooth code
+- firmware\        images flashed to the device
+- gyari\           original factory firmware
+- hardver\         board drawings and manuals
+- eszkozok\        serial log scripts
+- naplo\           last successful boot log
 
-A keszuleken futo alkalmazas
-- fajl: firmware\esp_brookesia_demo.bin
-- meret: 6379200 bajt
+Application running on the device
+- file: firmware\esp_brookesia_demo.bin
+- size: 6379200 bytes
 - SHA256: 8E5CEF81A30E55513C65BE42C819F7F94BA9F06E0526ECF50532C387F6461008
-- flash cim: 0x10000
+- flash address: 0x10000
 
-Feltoltes
-A FELTOLTES.bat csak az alkalmazast irja fel. Az SD-kartyat nem formazza.
-A gep COM portjat a szkript elso argumentumakent add meg, peldaul:
+Flash
+FELTOLTES.bat writes only the application. It does not format the SD card.
+Pass the COM port as the first argument, for example:
 
   FELTOLTES.bat COM11
 
-Ha nincs argumentum, a COM11 portot hasznalja.
+If no argument is given, it uses COM11.
 
-Forditas
-A forras a forras\ mappaban van. A Bluetooth kod relativ uton all:
+Build
+The source is in the forras\ folder. The Bluetooth code uses a relative path:
 forras\third_party\esp32-p4-c6-le-audio
 
-Kornyezet: PlatformIO, pioarduino, ESP-IDF 5.5.4, kornyezet neve jc8012-factory.
-Ha a pio run Windowson megall, a mar lekonfiguralt build Ninja-val keszitheto:
+Environment: PlatformIO, pioarduino, ESP-IDF 5.5.4, environment name jc8012-factory.
+If pio run stops on Windows, an already configured build can be made with Ninja:
 
   ninja gen_project_binary
 
-Hardver, amihez ez a mentes tartozik
-- lap: JC8012P4A1, ESP32-P4 + ESP32-C6
-- kijelzo: JD9365, 800x1280, regi panel init
-- erintes: GSL3680
+Hardware for this snapshot
+- board: JC8012P4A1, ESP32-P4 + ESP32-C6
+- display: JD9365, 800x1280, old panel init
+- touch: GSL3680
 - SD: SDMMC slot 0, /sdcard
-- hang: a lap kodekje, Helix MP3
-- Bluetooth Classic: Soft-BR az ESP32-C6-on
+- audio: onboard codec, Helix MP3
+- Bluetooth Classic: Soft-BR on the ESP32-C6
 
-Fontos
-- Az SD-kartyat ne formazd.
-- A gyari\ mappaban levo kep az eredeti gyari firmware.
-- A C6 Soft-BR firmware a forras\firmware\network_adapter.bin fajlban van, es az alkalmazasba is bele van epitve.
-- A Settings menu Bluetooth kapcsoloja nem a Music Player Bluetooth utja.
+Notes
+- Do not format the SD card.
+- The image in gyari\ is the original factory firmware.
+- The C6 Soft-BR firmware is in forras\firmware\network_adapter.bin and is also built into the application.
+- The Bluetooth switch in Settings is not the Music Player Bluetooth path.
