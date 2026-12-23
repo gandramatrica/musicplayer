@@ -5,6 +5,7 @@ Status: checked player running on the device
 This folder is the complete snapshot of the working JC8012P4 music player.
 The factory phone menu remains. Music Player plays MP3 files from the SD card, with no demo songs.
 The player screen is in Hungarian. These notes are in English.
+Edited and verified with Cursor.
 
 What it does now
 - SD MP3 list with folders, search, shuffle, and repeat

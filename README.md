@@ -5,6 +5,8 @@ It keeps the factory phone menu. Music Player plays MP3 files from the SD card, 
 
 The player screen itself is in Hungarian. This repository documentation is in English.
 
+Edited and verified with Cursor.
+
 ![JC8012P4A1 front panel](hardver/board1.jpg)
 
 ![JC8012P4A1 board](hardver/board2.jpg)
