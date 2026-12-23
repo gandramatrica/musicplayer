@@ -1,0 +1,1192 @@
+I (654) esp_image: segment 1: paddr=004c978c vaddr=30100000 sizeESP-ROM:esp32p4-eco2-20240710
+Build:Jul 10 2024
+rst:0x17 (CHIP_USB_UART_RESET),boot:0xe (SPI_FAST_FLASH_BOOT)
+Core0 Saved PC:0x4ff09856
+Core1 Saved PC:0x4ff09856
+SPI mode:DIO, clock div:1
+load:0x4ff33ce0,len:0x173c
+load:0x4ff29ed0,len:0xff0
+load:0x4ff2cbd0,len:0x3608
+entry 0x4ff29eda
+I (27) boot: ESP-IDF 5.5.4 2nd stage bootloader
+I (28) boot: compile time Dec 19 2026 18:12:33
+I (28) boot: Multicore bootloader
+I (29) boot: chip revision: v1.3
+I (30) boot: efuse block revision: v0.3
+I (34) qio_mode: Enabling default flash chip QIO
+I (38) boot.esp32p4: SPI Speed      : 80MHz
+I (42) boot.esp32p4: SPI Mode       : QIO
+I (46) boot.esp32p4: SPI Flash Size : 16MB
+I (50) boot: Enabling RNG early entropy source...
+I (54) boot: Partition Table:
+I (57) boot: ## Label            Usage          Type ST Offset   Length
+I (63) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (70) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (76) boot:  2 factory          factory app      00 00 00010000 00900000
+I (83) boot:  3 storage          Unknown data     01 82 00910000 00400000
+I (90) boot: End of partition table
+I (93) esp_image: segment 0: paddr=00010020 vaddr=48140020 size=4b9764h (4953956) map
+I (654) esp_image: segment 1: paddr=004c978c vaddr=30100000 size=00068h (   104) load
+I (656) esp_image: segment 2: paddr=004c97fc vaddr=4ff00000 size=0681ch ( 26652) load
+I (662) esp_image: segment 3: paddr=004d0020 vaddr=48000020 size=13ade0h (1289696) map
+I (810) esp_image: segment 4: paddr=0060ae08 vaddr=4ff0681c size=156b4h ( 87732) load
+I (824) esp_image: segment 5: paddr=006204c4 vaddr=4ff1bf00 size=051b0h ( 20912) load
+I (828) esp_image: segment 6: paddr=0062567c vaddr=50108080 size=00020h (    32) load
+I (836) boot: Loaded app from partition at offset 0x10000
+I (836) boot: Disabling RNG early entropy source...
+I (851) hex_psram: vendor id    : 0x0d (AP)
+I (851) hex_psram: Latency      : 0x01 (Fixed)
+I (852) hex_psram: DriveStr.    : 0x00 (25 Ohm)
+I (852) hex_psram: dev id       : 0x03 (generation 4)
+I (857) hex_psram: density      : 0x07 (256 Mbit)
+I (861) hex_psram: good-die     : 0x06 (Pass)
+I (865) hex_psram: SRF          : 0x02 (Slow Refresh)
+I (870) hex_psram: BurstType    : 0x00 ( Wrap)
+I (874) hex_psram: BurstLen     : 0x03 (2048 Byte)
+I (879) hex_psram: BitMode      : 0x01 (X16 Mode)
+I (883) hex_psram: Readlatency  : 0x04 (14 cycles@Fixed)
+I (888) hex_psram: DriveStrength: 0x00 (1/1)
+I (892) MSPI Timing: Enter psram timing tuning
+I esp_psram: Found 32MB PSRAM device
+I esp_psram: Speed: 200MHz
+I (1298) mmu_psram: .rodata xip on psram
+I (1360) mmu_psram: .text xip on psram
+I (1361) hex_psram: psram CS IO is dedicated
+I (1361) cpu_start: Multicore app
+I (1735) esp_psram: SPI SRAM memory test OK
+I (1743) cpu_start: GPIO 38 and 37 are used as console UART I/O pins
+I (1744) cpu_start: Pro cpu start user code
+I (1744) cpu_start: cpu freq: 360000000 Hz
+I (1746) app_init: Application information:
+I (1750) app_init: Project name:     esp_brookesia_demo
+I (1755) app_init: App version:      1.0.1
+I (1759) app_init: Compile time:     Dec 23 2026 20:20:36
+I (1764) app_init: ELF file SHA256:  c28bfe37a...
+I (1768) app_init: ESP-IDF:          5.5.4
+I (1772) efuse_init: Min chip rev:     v1.0
+I (1776) efuse_init: Max chip rev:     v1.99 
+I (1780) efuse_init: Chip rev:         v1.3
+I (1784) heap_init: Initializing. RAM available for dynamic allocation:
+I (1790) heap_init: At 4FF2AF10 len 000100B0 (64 KiB): RETENT_RAM
+I (1796) heap_init: At 4FF3AFC0 len 00004BF0 (18 KiB): RAM
+I (1801) heap_init: At 4FF447C0 len 0003B840 (238 KiB): RAM
+I (1807) heap_init: At 501080A0 len 00007F60 (31 KiB): RTCRAM
+I (1812) heap_init: At 30100068 len 00001F98 (7 KiB): TCM
+I (1817) esp_psram: Adding pool of 26624K of PSRAM memory to heap allocator
+I (1824) esp_psram: Adding pool of 20K of PSRAM memory gap generated due to end address alignment of irom to the heap allocator
+I (1835) esp_psram: Adding pool of 26K of PSRAM memory gap generated due to end address alignment of drom to the heap allocator
+W (1847) spi_flash: Detected boya flash chip but using generic driver. For optimal functionality, enable `SPI_FLASH_SUPPORT_BOYA_CHIP` in menuconfig
+I (1859) spi_flash: detected chip: generic
+I (1863) spi_flash: flash io: qio
+I (1907) main_task: Started on CPU0
+I (1910) main_task: Calling app_main()
+I (1998) ESP32_P4_EV: Partition size: total: 3848081, used: 3630464
+I (1998) main: SPIFFS mount successfully
+W (1998) ldo: The voltage value 0 is out of the recommended range [500, 2700]
+I (2004) sdmmc_periph: sdmmc_host_init: SDMMC host already initialized, skipping init flow
+I (2055) main: SD card mount successfully
+W (2055) i2c.master: Please check pull-up resistances whether be connected properly. Otherwise unexpected behavior would happen. For more detailed information, please read docs
+W (2063) i2s_common: dma frame num is adjusted to 256 to align the dma buffer with 64, bufsize = 512
+W (2072) i2s_common: dma frame num is adjusted to 256 to align the dma buffer with 64, bufsize = 512
+I (2086) ES8311: Work in Slave mode
+I (2093) ES8311: Work in Slave mode
+I (2097) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (2097) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:16000 mask:3
+I (2099) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (2104) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:16000 mask:3
+I (2125) Adev_Codec: Open codec device OK
+I (2126) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (2126) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:16000 mask:3
+I (2144) Adev_Codec: Open codec device OK
+I (2144) LVGL: Starting LVGL task
+W (2144) ledc: GPIO 23 is not usable, maybe conflict with others
+I (2145) ESP32_P4_EV: MIPI DSI PHY Powered on
+I (2150) ESP32_P4_EV: Install MIPI DSI LCD control panel
+I (2154) ESP32_P4_EV: Install ILI9881C LCD control panel
+I (2159) jd9365: version: 1.0.2
+I (2319) jd9365: LCD ID: 93 65 04
+I (2446) ESP32_P4_EV: Display initialized
+I (2446) ESP32_P4_EV: Display resolution 800x1280
+E (2447) lcd_panel: esp_lcd_panel_swap_xy(50): swap_xy is not supported by this panel
+W (2450) gsl3680: Unable to initialize the I2C address
+I (2515) gsl3680: init gls3680
+I (2515) gsl3680: gsl3680 connect
+I (2515) gsl3680: gsl3680 read reg 0xf0 before is 0 0 0 0
+I (2535) gsl3680: gsl3680 writing 0xf0 0x12
+I (2555) gsl3680: gsl3680 read reg 0xf0 after is 12 34 56 0
+I (2555) gsl3680: start init
+I (2555) gsl3680: clear reg
+I (2699) gsl3680: start load fw
+I (3526) gsl3680: load fw success
+I (3526) gsl3680: enter
+I (3537) gsl_point_id: gsl_DataInit
+I (3597) gsl3680: enter
+I (3607) gsl_point_id: gsl_DataInit
+I (3607) gsl3680: enter read_ram_fw
+I (3637) gsl3680: gsl3680 startup_chip failed read 0xb0 = 5a,5a,5a,5a 
+I (3637) ESP32_P4_EV: Setting LCD backlight: 100%
+[WARN] [esp_brookesia_core.cpp:46](getDisplaySize): Display is not set, use default display
+[INFO] [esp_brookesia_core.cpp:204](beginCore): Library version: 0.4.1
+[WARN] [esp_brookesia_phone_manager.cpp:72](begin): No touch device is set, try to use default touch device
+[WARN] [esp_brookesia_phone_manager.cpp:76](begin): Using default touch device(@0x0x485fb0f4)
+I (3970) MusicPlayer: Found 818 MP3 files in /sdcard
+I (3970) MusicPlayer: MP3 : Lobby/Lobby1.mp3
+I (3970) MusicPlayer: MP3 : Lobby/Lobby10.mp3
+I (3972) MusicPlayer: MP3 : Lobby/Lobby100.mp3
+I (3976) MusicPlayer: MP3 : Lobby/Lobby101.mp3
+I (3980) MusicPlayer: MP3 : Lobby/Lobby102.mp3
+I (3984) MusicPlayer: MP3 : Lobby/Lobby103.mp3
+I (3988) MusicPlayer: MP3 : Lobby/Lobby104.mp3
+I (3993) MusicPlayer: MP3 : Lobby/Lobby105.mp3
+I (3997) MusicPlayer: MP3 : Lobby/Lobby106.mp3
+I (4001) MusicPlayer: MP3 : Lobby/Lobby11.mp3
+I (4005) MusicPlayer: MP3 : Lobby/Lobby12.mp3
+I (4009) MusicPlayer: MP3 : Lobby/Lobby13.mp3
+I (4013) MusicPlayer: MP3 : Lobby/Lobby14.mp3
+I (4017) MusicPlayer: MP3 : Lobby/Lobby15.mp3
+I (4021) MusicPlayer: MP3 : Lobby/Lobby16.mp3
+I (4025) MusicPlayer: MP3 : Lobby/Lobby17.mp3
+I (4029) MusicPlayer: MP3 : Lobby/Lobby18.mp3
+I (4033) MusicPlayer: MP3 : Lobby/Lobby19.mp3
+I (4038) MusicPlayer: MP3 : Lobby/Lobby2.mp3
+I (4042) MusicPlayer: MP3 : Lobby/Lobby20.mp3
+I (4046) MusicPlayer: MP3 : Lobby/Lobby21.mp3
+I (4050) MusicPlayer: MP3 : Lobby/Lobby22.mp3
+I (4054) MusicPlayer: MP3 : Lobby/Lobby23.mp3
+I (4058) MusicPlayer: MP3 : Lobby/Lobby24.mp3
+I (4062) MusicPlayer: MP3 : Lobby/Lobby25.mp3
+I (4066) MusicPlayer: MP3 : Lobby/Lobby26.mp3
+I (4070) MusicPlayer: MP3 : Lobby/Lobby27.mp3
+I (4074) MusicPlayer: MP3 : Lobby/Lobby28.mp3
+I (4078) MusicPlayer: MP3 : Lobby/Lobby29.mp3
+I (4082) MusicPlayer: MP3 : Lobby/Lobby3.mp3
+I (4086) MusicPlayer: MP3 : Lobby/Lobby30.mp3
+I (4090) MusicPlayer: MP3 : Lobby/Lobby31.mp3
+I (4094) MusicPlayer: MP3 : Lobby/Lobby32.mp3
+I (4099) MusicPlayer: MP3 : Lobby/Lobby33.mp3
+I (4103) MusicPlayer: MP3 : Lobby/Lobby34.mp3
+I (4107) MusicPlayer: MP3 : Lobby/Lobby35.mp3
+I (4111) MusicPlayer: MP3 : Lobby/Lobby36.mp3
+I (4115) MusicPlayer: MP3 : Lobby/Lobby37.mp3
+I (4119) MusicPlayer: MP3 : Lobby/Lobby38.mp3
+I (4123) MusicPlayer: MP3 : Lobby/Lobby39.mp3
+I (4127) MusicPlayer: MP3 : Lobby/Lobby4.mp3
+I (4131) MusicPlayer: MP3 : Lobby/Lobby40.mp3
+I (4135) MusicPlayer: MP3 : Lobby/Lobby41.mp3
+I (4139) MusicPlayer: MP3 : Lobby/Lobby42.mp3
+I (4143) MusicPlayer: MP3 : Lobby/Lobby43.mp3
+I (4147) MusicPlayer: MP3 : Lobby/Lobby44.mp3
+I (4152) MusicPlayer: MP3 : Lobby/Lobby45.mp3
+I (4156) MusicPlayer: MP3 : Lobby/Lobby46.mp3
+I (4160) MusicPlayer: MP3 : Lobby/Lobby47.mp3
+I (4164) MusicPlayer: MP3 : Lobby/Lobby48.mp3
+I (4168) MusicPlayer: MP3 : Lobby/Lobby49.mp3
+I (4172) MusicPlayer: MP3 : Lobby/Lobby5.mp3
+I (4176) MusicPlayer: MP3 : Lobby/Lobby50.mp3
+I (4180) MusicPlayer: MP3 : Lobby/Lobby51.mp3
+I (4184) MusicPlayer: MP3 : Lobby/Lobby52.mp3
+I (4188) MusicPlayer: MP3 : Lobby/Lobby53.mp3
+I (4192) MusicPlayer: MP3 : Lobby/Lobby54.mp3
+I (4196) MusicPlayer: MP3 : Lobby/Lobby55.mp3
+I (4200) MusicPlayer: MP3 : Lobby/Lobby56.mp3
+I (4204) MusicPlayer: MP3 : Lobby/Lobby57.mp3
+I (4209) MusicPlayer: MP3 : Lobby/Lobby58.mp3
+I (4213) MusicPlayer: MP3 : Lobby/Lobby59.mp3
+I (4217) MusicPlayer: MP3 : Lobby/Lobby6.mp3
+I (4221) MusicPlayer: MP3 : Lobby/Lobby60.mp3
+I (4225) MusicPlayer: MP3 : Lobby/Lobby61.mp3
+I (4229) MusicPlayer: MP3 : Lobby/Lobby62.mp3
+I (4233) MusicPlayer: MP3 : Lobby/Lobby63.mp3
+I (4237) MusicPlayer: MP3 : Lobby/Lobby64.mp3
+I (4241) MusicPlayer: MP3 : Lobby/Lobby65.mp3
+I (4245) MusicPlayer: MP3 : Lobby/Lobby66.mp3
+I (4249) MusicPlayer: MP3 : Lobby/Lobby67.mp3
+I (4253) MusicPlayer: MP3 : Lobby/Lobby68.mp3
+I (4257) MusicPlayer: MP3 : Lobby/Lobby69.mp3
+I (4261) MusicPlayer: MP3 : Lobby/Lobby7.mp3
+I (4265) MusicPlayer: MP3 : Lobby/Lobby70.mp3
+I (4270) MusicPlayer: MP3 : Lobby/Lobby71.mp3
+I (4274) MusicPlayer: MP3 : Lobby/Lobby72.mp3
+I (4278) MusicPlayer: MP3 : Lobby/Lobby73.mp3
+I (4282) MusicPlayer: MP3 : Lobby/Lobby74.mp3
+I (4286) MusicPlayer: MP3 : Lobby/Lobby75.mp3
+I (4290) MusicPlayer: MP3 : Lobby/Lobby76.mp3
+I (4294) MusicPlayer: MP3 : Lobby/Lobby77.mp3
+I (4298) MusicPlayer: MP3 : Lobby/Lobby78.mp3
+I (4302) MusicPlayer: MP3 : Lobby/Lobby79.mp3
+I (4306) MusicPlayer: MP3 : Lobby/Lobby8.mp3
+I (4310) MusicPlayer: MP3 : Lobby/Lobby80.mp3
+I (4314) MusicPlayer: MP3 : Lobby/Lobby81.mp3
+I (4318) MusicPlayer: MP3 : Lobby/Lobby82.mp3
+I (4323) MusicPlayer: MP3 : Lobby/Lobby83.mp3
+I (4327) MusicPlayer: MP3 : Lobby/Lobby84.mp3
+I (4331) MusicPlayer: MP3 : Lobby/Lobby85.mp3
+I (4335) MusicPlayer: MP3 : Lobby/Lobby86.mp3
+I (4339) MusicPlayer: MP3 : Lobby/Lobby87.mp3
+I (4343) MusicPlayer: MP3 : Lobby/Lobby88.mp3
+I (4347) MusicPlayer: MP3 : Lobby/Lobby89.mp3
+I (4351) MusicPlayer: MP3 : Lobby/Lobby9.mp3
+I (4355) MusicPlayer: MP3 : Lobby/Lobby90.mp3
+I (4359) MusicPlayer: MP3 : Lobby/Lobby91.mp3
+I (4363) MusicPlayer: MP3 : Lobby/Lobby92.mp3
+I (4367) MusicPlayer: MP3 : Lobby/Lobby93.mp3
+I (4371) MusicPlayer: MP3 : Lobby/Lobby94.mp3
+I (4375) MusicPlayer: MP3 : Lobby/Lobby95.mp3
+I (4380) MusicPlayer: MP3 : Lobby/Lobby96.mp3
+I (4384) MusicPlayer: MP3 : Lobby/Lobby97.mp3
+I (4388) MusicPlayer: MP3 : Lobby/Lobby98.mp3
+I (4392) MusicPlayer: MP3 : Lobby/Lobby99.mp3
+I (4396) MusicPlayer: MP3 : Mulatos/004-Slade - Born To Be Wild.mp3
+I (4402) MusicPlayer: MP3 : Mulatos/009-Stevie Wonder - Superstition.mp3
+I (4408) MusicPlayer: MP3 : Mulatos/01 - Isolada.mp3
+I (4413) MusicPlayer: MP3 : Mulatos/01 - Listen To The Music m�solata.mp3
+I (4420) MusicPlayer: MP3 : Mulatos/01 - Listen To The Music.mp3
+I (4425) MusicPlayer: MP3 : Mulatos/01 - Living Next Door To Alice.mp3
+I (4432) MusicPlayer: MP3 : Mulatos/01 - My Father's Eyes.mp3
+I (4437) MusicPlayer: MP3 : Mulatos/01 - Stumblin' In.mp3
+I (4442) MusicPlayer: MP3 : Mulatos/01 Falco - Wiener Blut.mp3
+I (4448) MusicPlayer: MP3 : Mulatos/01 Gli occhi miei_Dino.mp3
+I (4453) MusicPlayer: MP3 : Mulatos/01 K�m hat�s.mp3
+I (4458) MusicPlayer: MP3 : Mulatos/01-K�v�nj igazi unnepet.mp3
+I (4464) MusicPlayer: MP3 : Mulatos/012-Mungo Jerry - Baby Jump.mp3
+I (4470) MusicPlayer: MP3 : Mulatos/013-Deep Purple - Black Night.mp3
+I (4476) MusicPlayer: MP3 : Mulatos/014-Aerosmith - Walkin' The Dog.mp3
+I (4482) MusicPlayer: MP3 : Mulatos/01MEGI~1.MP3
+I (4486) MusicPlayer: MP3 : Mulatos/02 - Come As You Are.mp3
+I (4492) MusicPlayer: MP3 : Mulatos/02 - In Existence.mp3
+I (4497) MusicPlayer: MP3 : Mulatos/02 - sz�m  2.mp3
+I (4501) MusicPlayer: MP3 : Mulatos/02 - Velocidade.mp3
+I (4506) MusicPlayer: MP3 : Mulatos/02 Ma J�l Vagyok.mp3
+I (4511) MusicPlayer: MP3 : Mulatos/02 The Shoop Shoop Song.mp3
+I (4517) MusicPlayer: MP3 : Mulatos/02-inna_-_hot-atrium.mp3
+I (4522) MusicPlayer: MP3 : Mulatos/02-Sz�llj fel magasra.mp3
+I (4528) MusicPlayer: MP3 : Mulatos/021-Thin Lizzy - Whisky In The Jar.mp3
+I (4535) MusicPlayer: MP3 : Mulatos/026-Mungo Jerry - Open Up.mp3
+I (4540) MusicPlayer: MP3 : Mulatos/027-Frank Marino & Mahogany Rush - Roadhouse Blues.mp3
+I (4549) MusicPlayer: MP3 : Mulatos/03 - Amdjer de nos Terra.mp3
+I (4554) MusicPlayer: MP3 : Mulatos/03 - Dephazz - My Society.mp3
+I (4560) MusicPlayer: MP3 : Mulatos/03 - Don't Play Your Rock 'N' Roll To Me.mp3
+I (4567) MusicPlayer: MP3 : Mulatos/03 - Emma.mp3
+I (4571) MusicPlayer: MP3 : Mulatos/03 - Gianni Morandi - In amore (feat.Barbara Cola).mp3
+I (4580) MusicPlayer: MP3 : Mulatos/03 - Tearing Us Apart.mp3
+I (4585) MusicPlayer: MP3 : Mulatos/03 I Must.mp3
+I (4589) MusicPlayer: MP3 : Mulatos/03 If I Could Turn Back Time.mp3
+I (4595) MusicPlayer: MP3 : Mulatos/03 Jelly & Fish _ Appreciation (Radio Mix).mp3
+I (4603) MusicPlayer: MP3 : Mulatos/03 My Lovin' (You're Never Gonna Get It).mp3
+I (4610) MusicPlayer: MP3 : Mulatos/03 Piramis-Aj�nd�k.MP3
+I (4615) MusicPlayer: MP3 : Mulatos/034-Metallica - Whiskey In The Jar.mp3
+I (4622) MusicPlayer: MP3 : Mulatos/04 - Gianni Morandi - Io sono un treno.mp3
+I (4629) MusicPlayer: MP3 : Mulatos/04 - Long Train Runnin'.mp3
+I (4634) MusicPlayer: MP3 : Mulatos/04 - Oh Carol.mp3
+I (4639) MusicPlayer: MP3 : Mulatos/04 - sz�m  4.mp3
+I (4644) MusicPlayer: MP3 : Mulatos/04 Di  Zihan & Kamien _ Homebase.mp3
+I (4650) MusicPlayer: MP3 : Mulatos/04 Dido _ Worthless.mp3
+I (4655) MusicPlayer: MP3 : Mulatos/04 Long Train Runnin'.mp3
+I (4661) MusicPlayer: MP3 : Mulatos/04-depeche_mode-enjoy_the_silence.mp3
+I (4667) MusicPlayer: MP3 : Mulatos/04. Nazareth - Love Hurts.mp3
+I (4673) MusicPlayer: MP3 : Mulatos/043-Paul Rogers - Born Under A Bad Sign.mp3
+I (4680) MusicPlayer: MP3 : Mulatos/047-INXS - Born To Be Wild.mp3
+I (4686) MusicPlayer: MP3 : Mulatos/05 - Adriano Celentano - Susanna.mp3
+I (4693) MusicPlayer: MP3 : Mulatos/05 - Carnival.mp3
+I (4697) MusicPlayer: MP3 : Mulatos/05 - Djarmai di Meu.mp3
+I (4703) MusicPlayer: MP3 : Mulatos/05 - One Chance.mp3
+I (4708) MusicPlayer: MP3 : Mulatos/05-Grace Jones-Party Girl.mp3
+I (4713) MusicPlayer: MP3 : Mulatos/054-Def Leppard - Let's Get Rocked.mp3
+I (4720) MusicPlayer: MP3 : Mulatos/055-Robert Palmer - Bad Case Of Loving You (Doctor, Doctor).mp3
+I (4729) MusicPlayer: MP3 : Mulatos/06 - Hoodoo.mp3
+I (4733) MusicPlayer: MP3 : Mulatos/06 - It's Your Life.mp3
+I (4739) MusicPlayer: MP3 : Mulatos/06 - One Love.mp3
+I (4743) MusicPlayer: MP3 : Mulatos/06 Casa Bianca_Marisa Sannia.mp3
+I (4750) MusicPlayer: MP3 : Mulatos/06 I Got You Babe.mp3
+I (4755) MusicPlayer: MP3 : Mulatos/06 Ron_Piazza Grande.mp3
+I (4760) MusicPlayer: MP3 : Mulatos/07 - Going Down Slow.mp3
+I (4765) MusicPlayer: MP3 : Mulatos/07 - I Shot The Sheriff.mp3
+I (4771) MusicPlayer: MP3 : Mulatos/07 - Lenny Kravitz - Mr.Cab Driver .mp3
+I (4778) MusicPlayer: MP3 : Mulatos/07 - sz�m  7.mp3
+I (4782) MusicPlayer: MP3 : Mulatos/07 - Woyaya.mp3
+I (4787) MusicPlayer: MP3 : Mulatos/07 Sereno � - Drupi.mp3
+I (4792) MusicPlayer: MP3 : Mulatos/078-Status Quo - In My Chair.mp3
+I (4798) MusicPlayer: MP3 : Mulatos/08  il cuore e uno zingaro_Nicola Di Bari.mp3
+I (4806) MusicPlayer: MP3 : Mulatos/08-depeche_mode-strangelove.mp3
+I (4812) MusicPlayer: MP3 : Mulatos/082-Murray Head - Damned For All Time.mp3
+I (4818) MusicPlayer: MP3 : Mulatos/083-The Doors - Break On Through.mp3
+I (4825) MusicPlayer: MP3 : Mulatos/086-The Troggs - No Particular Place To Go.mp3
+I (4832) MusicPlayer: MP3 : Mulatos/089-Slade - Get Down Get With It.mp3
+I (4839) MusicPlayer: MP3 : Mulatos/09 - Born In Time.mp3
+I (4844) MusicPlayer: MP3 : Mulatos/09 - Come To Me.mp3
+I (4849) MusicPlayer: MP3 : Mulatos/09 - Take Me In Your Arms (Rock Me).mp3
+I (4855) MusicPlayer: MP3 : Mulatos/09 John Pizzarelli - Nature Boy.mp3
+I (4862) MusicPlayer: MP3 : Mulatos/090-Deep Purple - Strange Kind Of Woman.mp3
+I (4869) MusicPlayer: MP3 : Mulatos/093-Nazareth - Beggars Day.mp3
+I (4875) MusicPlayer: MP3 : Mulatos/10 - It Keeps You Runnin'.mp3
+I (4880) MusicPlayer: MP3 : Mulatos/10 - Sick And Tired.mp3
+I (4886) MusicPlayer: MP3 : Mulatos/12 - Camillo (new recording).mp3
+I (4892) MusicPlayer: MP3 : Mulatos/12 - You Belong To Me.mp3
+I (4897) MusicPlayer: MP3 : Mulatos/12 You Belong To Me.mp3
+I (4902) MusicPlayer: MP3 : Mulatos/13 - Could You Be Loved.mp3
+I (4908) MusicPlayer: MP3 : Mulatos/14 - What A Fool Believes.mp3
+I (4914) MusicPlayer: MP3 : Mulatos/14 What A Fool Believes.mp3
+I (4920) MusicPlayer: MP3 : Mulatos/15 - Minute By Minute.mp3
+I (4925) MusicPlayer: MP3 : Mulatos/15 Minute By Minute.mp3
+I (4930) MusicPlayer: MP3 : Mulatos/16 - Dependin' On You.mp3
+I (4936) MusicPlayer: MP3 : Mulatos/16 - Needles And Pins.mp3
+I (4941) MusicPlayer: MP3 : Mulatos/16 Dependin' On You.mp3
+I (4947) MusicPlayer: MP3 : Mulatos/20 - Dangerous.mp3
+I (4951) MusicPlayer: MP3 : Mulatos/20 - You Sexy Thing (Remix).mp3
+I (4958) MusicPlayer: MP3 : Mulatos/20 Dangerous.mp3
+I (4962) MusicPlayer: MP3 : Mulatos/25 pop.01.Sound 04.mp3
+I (4967) MusicPlayer: MP3 : Mulatos/25 pop.02.Sound 05.mp3
+I (4973) MusicPlayer: MP3 : Mulatos/25 pop.03.Sound 07.mp3
+I (4978) MusicPlayer: MP3 : Mulatos/25 pop.04.Sound 08.mp3
+I (4983) MusicPlayer: MP3 : Mulatos/25 pop.05.Sound 11.mp3
+I (4988) MusicPlayer: MP3 : Mulatos/25 pop.06.Sound 12.mp3
+I (4993) MusicPlayer: MP3 : Mulatos/25 pop.07.n�vtelen.mp3
+I (4999) MusicPlayer: MP3 : Mulatos/25 pop.08.Sound 20.mp3
+I (5004) MusicPlayer: MP3 : Mulatos/25 pop.09.Sound 21.mp3
+I (5009) MusicPlayer: MP3 : Mulatos/25 pop.10.Sound 22.mp3
+I (5014) MusicPlayer: MP3 : Mulatos/25 pop.11.n�vtelen.mp3
+I (5019) MusicPlayer: MP3 : Mulatos/25 pop.12.n�vtelen.mp3
+I (5025) MusicPlayer: MP3 : Mulatos/25 pop.13.Sound 23.mp3
+I (5030) MusicPlayer: MP3 : Mulatos/25 pop.14.Sound 24.mp3
+I (5035) MusicPlayer: MP3 : Mulatos/25 pop.15.Sound 27.mp3
+I (5040) MusicPlayer: MP3 : Mulatos/25 pop.16.Sound 28.mp3
+I (5045) MusicPlayer: MP3 : Mulatos/5-80 sl�g.01.Sound 01.mp3
+I (5051) MusicPlayer: MP3 : Mulatos/5-80 sl�g.02.Sound 02.mp3
+I (5056) MusicPlayer: MP3 : Mulatos/5-80 sl�g.03.Sound 03.mp3
+I (5062) MusicPlayer: MP3 : Mulatos/5-80 sl�g.04.Sound 04.mp3
+I (5067) MusicPlayer: MP3 : Mulatos/5-80 sl�g.05.Sound 05.mp3
+I (5073) MusicPlayer: MP3 : Mulatos/5-80 sl�g.06.Sound 06.mp3
+I (5078) MusicPlayer: MP3 : Mulatos/5-80 sl�g.07.Sound 07.mp3
+I (5084) MusicPlayer: MP3 : Mulatos/5-80 sl�g.08.Sound 08.mp3
+I (5089) MusicPlayer: MP3 : Mulatos/5-80 sl�g.09.Sound 09.mp3
+I (5095) MusicPlayer: MP3 : Mulatos/50 soul.01.Sound 01.mp3
+I (5100) MusicPlayer: MP3 : Mulatos/50 soul.02.Sound 02.mp3
+I (5105) MusicPlayer: MP3 : Mulatos/50 soul.03.Sound 03.mp3
+I (5111) MusicPlayer: MP3 : Mulatos/50 soul.04.Sound 04.mp3
+I (5116) MusicPlayer: MP3 : Mulatos/50 soul.05.Sound 05.mp3
+I (5121) MusicPlayer: MP3 : Mulatos/50 soul.06.Sound 06.mp3
+I (5126) MusicPlayer: MP3 : Mulatos/50 soul.07.Sound 07.mp3
+I (5132) MusicPlayer: MP3 : Mulatos/50 soul.08.Sound 08.mp3
+I (5137) MusicPlayer: MP3 : Mulatos/50 soul.09.Sound 09.mp3
+I (5142) MusicPlayer: MP3 : Mulatos/50 soul.10.Sound 10.mp3
+I (5148) MusicPlayer: MP3 : Mulatos/50 soul.11.Sound 11.mp3
+I (5153) MusicPlayer: MP3 : Mulatos/50 soul.12.Sound 12.mp3
+I (5158) MusicPlayer: MP3 : Mulatos/50 soul.13.Sound 13.mp3
+I (5163) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.01.Sound 01.mp3
+I (5170) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.04.Sound 04.mp3
+I (5176) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.07.Sound 10.mp3
+I (5182) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.09.Sound 12.mp3
+I (5188) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.12.Sound 16.mp3
+I (5194) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.16.Sound 27.mp3
+I (5200) MusicPlayer: MP3 : Mulatos/7-8 smooth rock.18.Sound 29.mp3
+I (5205) MusicPlayer: MP3 : Mulatos/ABBA - Dancing Queen - 01.mp3
+I (5211) MusicPlayer: MP3 : Mulatos/ABBA - I Have A Dream - 07.mp3
+I (5217) MusicPlayer: MP3 : Mulatos/ABBA - Knowing Me, Knowing You - 02.mp3
+I (5224) MusicPlayer: MP3 : Mulatos/ABBA - The Name Of The Game - 17.mp3
+I (5230) MusicPlayer: MP3 : Mulatos/Acapulco.mp3
+I (5235) MusicPlayer: MP3 : Mulatos/adele demi.01.Sound 02.mp3
+I (5240) MusicPlayer: MP3 : Mulatos/adele demi.02.Sound 03.mp3
+I (5246) MusicPlayer: MP3 : Mulatos/adele demi.03.Sound 04.mp3
+I (5251) MusicPlayer: MP3 : Mulatos/adele demi.04.Sound 06.mp3
+I (5257) MusicPlayer: MP3 : Mulatos/adele demi.05.Sound 12.mp3
+I (5262) MusicPlayer: MP3 : Mulatos/adele demi.06.Sound 13.mp3
+I (5268) MusicPlayer: MP3 : Mulatos/adele demi.07.Sound 14.mp3
+I (5273) MusicPlayer: MP3 : Mulatos/adele demi.08.Sound 15.mp3
+I (5279) MusicPlayer: MP3 : Mulatos/adele demi.09.Sound 16.mp3
+I (5285) MusicPlayer: MP3 : Mulatos/adele demi.10.Sound 17.mp3
+I (5290) MusicPlayer: MP3 : Mulatos/adele demi.11.Sound 18.mp3
+I (5296) MusicPlayer: MP3 : Mulatos/adele demi.12.Sound 19.mp3
+I (5301) MusicPlayer: MP3 : Mulatos/adele demi.13.Sound 20.mp3
+I (5307) MusicPlayer: MP3 : Mulatos/adele demi.14.Sound 21.mp3
+I (5312) MusicPlayer: MP3 : Mulatos/adele demi.15.Sound 24.mp3
+I (5318) MusicPlayer: MP3 : Mulatos/adele demi.16.Sound 30.mp3
+I (5323) MusicPlayer: MP3 : Mulatos/adeleeeedam.01.Sound 04.mp3
+I (5329) MusicPlayer: MP3 : Mulatos/adeleeeedam.02.Sound 05.mp3
+I (5335) MusicPlayer: MP3 : Mulatos/after groov.01.Sound 01.mp3
+I (5340) MusicPlayer: MP3 : Mulatos/after groov.02.Sound 02.mp3
+I (5346) MusicPlayer: MP3 : Mulatos/after groov.03.Sound 05.mp3
+I (5352) MusicPlayer: MP3 : Mulatos/after groov.04.Sound 06.mp3
+I (5357) MusicPlayer: MP3 : Mulatos/after groov.05.Sound 09.mp3
+I (5363) MusicPlayer: MP3 : Mulatos/after groov.06.Sound 10.mp3
+I (5369) MusicPlayer: MP3 : Mulatos/after groov.07.Sound 12.mp3
+I (5374) MusicPlayer: MP3 : Mulatos/after groov.08.Sound 13.mp3
+I (5380) MusicPlayer: MP3 : Mulatos/amy elvis.01.Sound 01.mp3
+I (5385) MusicPlayer: MP3 : Mulatos/amy elvis.02.Sound 03.mp3
+I (5391) MusicPlayer: MP3 : Mulatos/amy elvis.03.Sound 05.mp3
+I (5396) MusicPlayer: MP3 : Mulatos/amy elvis.04.Sound 06.mp3
+I (5402) MusicPlayer: MP3 : Mulatos/amy elvis.05.Sound 07.mp3
+I (5407) MusicPlayer: MP3 : Mulatos/amy elvis.06.Sound 08.mp3
+I (5413) MusicPlayer: MP3 : Mulatos/angelina.mp3
+I (5417) MusicPlayer: MP3 : Mulatos/Apa kocsit hajt.mp3
+I (5422) MusicPlayer: MP3 : Mulatos/B.B. King - Eric Clapton - Help the Poor.mp3
+I (5429) MusicPlayer: MP3 : Mulatos/Barry White - Cant Get Enough Of Your Love, Babe.mp3
+I (5437) MusicPlayer: MP3 : Mulatos/Barry White - Never, Never Gonna Give Ya Up (20th Centry).mp3
+I (5446) MusicPlayer: MP3 : Mulatos/bbsantana.01.n�vtelen.mp3
+I (5451) MusicPlayer: MP3 : Mulatos/bbsantana.02.n�vtelen.mp3
+I (5456) MusicPlayer: MP3 : Mulatos/bbsantana.03.n�vtelen.mp3
+I (5462) MusicPlayer: MP3 : Mulatos/bbsantana.04.Sound 01.mp3
+I (5467) MusicPlayer: MP3 : Mulatos/bbsantana.05.Sound 02.mp3
+I (5473) MusicPlayer: MP3 : Mulatos/bbsantana.06.Sound 03.mp3
+I (5478) MusicPlayer: MP3 : Mulatos/bbsantana.07.Sound 04.mp3
+I (5484) MusicPlayer: MP3 : Mulatos/bbsantana.08.n�vtelen.mp3
+I (5489) MusicPlayer: MP3 : Mulatos/bbsantana.09.Sound 05.mp3
+I (5495) MusicPlayer: MP3 : Mulatos/Beatles1.mp3
+I (5499) MusicPlayer: MP3 : Mulatos/beautiful.01.Sound 01.mp3
+I (5505) MusicPlayer: MP3 : Mulatos/beautiful.02.Sound 05.mp3
+I (5510) MusicPlayer: MP3 : Mulatos/beautiful.03.Sound 06.mp3
+I (5515) MusicPlayer: MP3 : Mulatos/beautiful.04.Sound 07.mp3
+I (5521) MusicPlayer: MP3 : Mulatos/beautiful.05.Sound 08.mp3
+I (5526) MusicPlayer: MP3 : Mulatos/beautiful.06.Sound 09.mp3
+I (5532) MusicPlayer: MP3 : Mulatos/beautiful.07.Sound 11.mp3
+I (5537) MusicPlayer: MP3 : Mulatos/beautiful.08.Sound 12.mp3
+I (5543) MusicPlayer: MP3 : Mulatos/beautiful.09.Sound 13.mp3
+I (5548) MusicPlayer: MP3 : Mulatos/beautiful.10.Sound 14.mp3
+I (5554) MusicPlayer: MP3 : Mulatos/beautiful.11.Sound 15.mp3
+I (5559) MusicPlayer: MP3 : Mulatos/beautiful.12.Sound 16.mp3
+I (5565) MusicPlayer: MP3 : Mulatos/beautiful.13.Sound 17.mp3
+I (5570) MusicPlayer: MP3 : Mulatos/beautiful.14.Sound 19.mp3
+I (5576) MusicPlayer: MP3 : Mulatos/beautiful.15.Sound 20.mp3
+I (5581) MusicPlayer: MP3 : Mulatos/beautiful.16.Sound 22.mp3
+I (5587) MusicPlayer: MP3 : Mulatos/beautiful.17.Sound 28.mp3
+I (5592) MusicPlayer: MP3 : Mulatos/beautiful.18.Sound 29.mp3
+I (5597) MusicPlayer: MP3 : Mulatos/beautiful.19.Sound 31.mp3
+I (5603) MusicPlayer: MP3 : Mulatos/beautiful.20.Sound 35.mp3
+I (5608) MusicPlayer: MP3 : Mulatos/beautiful.21.Sound 37.mp3
+I (5614) MusicPlayer: MP3 : Mulatos/beautiful.22.Sound 39.mp3
+I (5619) MusicPlayer: MP3 : Mulatos/beautiful.23.Sound 41.mp3
+I (5625) MusicPlayer: MP3 : Mulatos/beautiful.24.Sound 42.mp3
+I (5630) MusicPlayer: MP3 : Mulatos/beautiful.25.Sound 44.mp3
+I (5636) MusicPlayer: MP3 : Mulatos/beautiful.26.Sound 45.mp3
+I (5641) MusicPlayer: MP3 : Mulatos/beautiful.27.Sound 46.mp3
+I (5647) MusicPlayer: MP3 : Mulatos/Beggars Day.mp3
+I (5651) MusicPlayer: MP3 : Mulatos/Belive.mp3
+I (5655) MusicPlayer: MP3 : Mulatos/Bill Withers - Aint No Sunshine When She s Gone.mp3
+I (5663) MusicPlayer: MP3 : Mulatos/Blackeyes - Neon Afterglow.mp3
+I (5669) MusicPlayer: MP3 : Mulatos/bocelli.01.Sound 01.mp3
+I (5674) MusicPlayer: MP3 : Mulatos/bocelli.02.Sound 02.mp3
+I (5680) MusicPlayer: MP3 : Mulatos/bocelli.03.Sound 04.mp3
+I (5685) MusicPlayer: MP3 : Mulatos/bocelli.04.Sound 06.mp3
+I (5690) MusicPlayer: MP3 : Mulatos/bocelli.05.Sound 07.mp3
+I (5696) MusicPlayer: MP3 : Mulatos/bocelli.06.Sound 08.mp3
+I (5701) MusicPlayer: MP3 : Mulatos/bocelli.07.Sound 09.mp3
+I (5706) MusicPlayer: MP3 : Mulatos/bocelli.08.Sound 10.mp3
+I (5711) MusicPlayer: MP3 : Mulatos/bocelli.09.Sound 11.mp3
+I (5717) MusicPlayer: MP3 : Mulatos/bocelli.10.Sound 12.mp3
+I (5722) MusicPlayer: MP3 : Mulatos/bocelli.11.Sound 13.mp3
+I (5727) MusicPlayer: MP3 : Mulatos/bocelli.12.Sound 14.mp3
+I (5733) MusicPlayer: MP3 : Mulatos/bocelli.13.Sound 15.mp3
+I (5738) MusicPlayer: MP3 : Mulatos/bocelli.14.Sound 16.mp3
+I (5743) MusicPlayer: MP3 : Mulatos/bocelli.15.Sound 17.mp3
+I (5749) MusicPlayer: MP3 : Mulatos/bocelli.16.Sound 18.mp3
+I (5754) MusicPlayer: MP3 : Mulatos/bocelli.17.Sound 20.mp3
+I (5759) MusicPlayer: MP3 : Mulatos/bocelli.18.Sound 21.mp3
+I (5764) MusicPlayer: MP3 : Mulatos/bocelli.19.Sound 22.mp3
+I (5770) MusicPlayer: MP3 : Mulatos/bocelli.20.Sound 23.mp3
+I (5775) MusicPlayer: MP3 : Mulatos/bocelli.21.Sound 24.mp3
+I (5780) MusicPlayer: MP3 : Mulatos/bocelli.22.Sound 25.mp3
+I (5786) MusicPlayer: MP3 : Mulatos/bocelli.23.Sound 26.mp3
+I (5791) MusicPlayer: MP3 : Mulatos/bocelli.24.Sound 27.mp3
+I (5796) MusicPlayer: MP3 : Mulatos/bocelli.25.Sound 29.mp3
+I (5801) MusicPlayer: MP3 : Mulatos/bocelli.26.Sound 30.mp3
+I (5807) MusicPlayer: MP3 : Mulatos/bocelli.27.Sound 31.mp3
+I (5812) MusicPlayer: MP3 : Mulatos/bocelli.28.Sound 32.mp3
+I (5817) MusicPlayer: MP3 : Mulatos/Body talk.mp3
+I (5822) MusicPlayer: MP3 : Mulatos/Boney M. - Kalimba De Luna - 18.mp3
+I (5828) MusicPlayer: MP3 : Mulatos/BONEYM~1.MP3
+I (5832) MusicPlayer: MP3 : Mulatos/bonita_dcs.mp3
+I (5837) MusicPlayer: MP3 : Mulatos/bring back.06.Sound 09.mp3
+I (5843) MusicPlayer: MP3 : Mulatos/Bryan Ferry - Don't Stop The Dance (Art Remastering).mp3
+I (5851) MusicPlayer: MP3 : Mulatos/califnight.01.Sound 01.mp3
+I (5856) MusicPlayer: MP3 : Mulatos/califnight.02.Sound 02.mp3
+I (5862) MusicPlayer: MP3 : Mulatos/califnight.03.Sound 03.mp3
+I (5867) MusicPlayer: MP3 : Mulatos/califnight.04.Sound 04.mp3
+I (5873) MusicPlayer: MP3 : Mulatos/califnight.05.Sound 05.mp3
+I (5878) MusicPlayer: MP3 : Mulatos/Caravan.mp3
+I (5883) MusicPlayer: MP3 : Mulatos/Carlos Santana & RobThomas - Smooth.mp3
+I (5890) MusicPlayer: MP3 : Mulatos/Charlie - Csak a zene van.mp3
+I (5895) MusicPlayer: MP3 : Mulatos/Charlie - J�g - dupla whiskyvel.mp3
+I (5902) MusicPlayer: MP3 : Mulatos/Che Sara.mp3
+I (5906) MusicPlayer: MP3 : Mulatos/Cher - Believe.mp3
+I (5911) MusicPlayer: MP3 : Mulatos/ciao amore.mp3
+I (5915) MusicPlayer: MP3 : Mulatos/Ciao,_Maria.mp3
+I (5920) MusicPlayer: MP3 : Mulatos/City Lights Fade _ Focus Music for Working, Study & Relaxation.mp3
+I (5929) MusicPlayer: MP3 : Mulatos/CON LA MISMA PIEDRA.mp3
+I (5934) MusicPlayer: MP3 : Mulatos/Cosa Della Vita.mp3
+I (5939) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - Bad Moon Rising - 11.mp3
+I (5947) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - Born On The Bayou - 05.mp3
+I (5956) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - Down On The Corner - 12.mp3
+I (5964) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - Green River - 02.mp3
+I (5972) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - Have You Ever Seen The Rain_ - 08.mp3
+I (5981) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - I Put A Spell On You - 04.mp3
+I (5989) MusicPlayer: MP3 : Mulatos/Creedence Clearwater Revival - Lodi - 16.mp3
+I (5996) MusicPlayer: MP3 : Mulatos/Csak cha-cha-cha.mp3
+I (6001) MusicPlayer: MP3 : Mulatos/Csokkiraly.mp3
+I (6006) MusicPlayer: MP3 : Mulatos/dami amy.01.Sound 02.mp3
+I (6011) MusicPlayer: MP3 : Mulatos/dami amy.02.Sound 03.mp3
+I (6017) MusicPlayer: MP3 : Mulatos/dami amy.03.Sound 04.mp3
+I (6022) MusicPlayer: MP3 : Mulatos/dami amy.04.Sound 05.mp3
+I (6027) MusicPlayer: MP3 : Mulatos/dami amy.05.Sound 06.mp3
+I (6033) MusicPlayer: MP3 : Mulatos/dami amy.06.Sound 08.mp3
+I (6038) MusicPlayer: MP3 : Mulatos/dami amy.07.Sound 09.mp3
+I (6044) MusicPlayer: MP3 : Mulatos/dami amy.08.Sound 10.mp3
+I (6049) MusicPlayer: MP3 : Mulatos/dami amy.09.Sound 11.mp3
+I (6054) MusicPlayer: MP3 : Mulatos/dami amy.10.Sound 12.mp3
+I (6060) MusicPlayer: MP3 : Mulatos/dami amy.11.Sound 13.mp3
+I (6065) MusicPlayer: MP3 : Mulatos/dami amy.12.Sound 14.mp3
+I (6070) MusicPlayer: MP3 : Mulatos/DARYL HALL_ Eyes For You [ Ain't No Doubt About It ].mp3
+I (6079) MusicPlayer: MP3 : Mulatos/deep gruuve.01.Sound 01.mp3
+I (6084) MusicPlayer: MP3 : Mulatos/deep gruuve.03.Sound 03.mp3
+I (6090) MusicPlayer: MP3 : Mulatos/deep gruuve.06.Sound 06.mp3
+I (6096) MusicPlayer: MP3 : Mulatos/deep gruuve.10.Sound 10.mp3
+I (6101) MusicPlayer: MP3 : Mulatos/deep gruuve.13.Sound 13.mp3
+I (6107) MusicPlayer: MP3 : Mulatos/Diana Ross-Upside Down.mp3
+I (6112) MusicPlayer: MP3 : Mulatos/Dilen.mp3
+I (6116) MusicPlayer: MP3 : Mulatos/Dj Ozzi Hawk - Rich Inna Life - Dj Ozzi Hawk.mp3
+I (6124) MusicPlayer: MP3 : Mulatos/Dj Ryker - CARUSO _ Afro House Remix I - AFRO GROOVE _ Dj Ryker.mp3
+I (6133) MusicPlayer: MP3 : Mulatos/DON'TC~1.MP3
+I (6137) MusicPlayer: MP3 : Mulatos/Dzsungel_rock.mp3
+I (6142) MusicPlayer: MP3 : Mulatos/Egy sz�l harang.mp3
+I (6147) MusicPlayer: MP3 : Mulatos/Egy_lany_mondja_el.mp3
+I (6152) MusicPlayer: MP3 : Mulatos/Elpattant egy .mp3
+I (6157) MusicPlayer: MP3 : Mulatos/elvis amy.01.Sound 01.mp3
+I (6163) MusicPlayer: MP3 : Mulatos/elvis amy.03.n�vtelen.mp3
+I (6168) MusicPlayer: MP3 : Mulatos/elvis amy.05.Sound 07.mp3
+I (6174) MusicPlayer: MP3 : Mulatos/elvis amy.07.Sound 11.mp3
+I (6179) MusicPlayer: MP3 : Mulatos/elvis amy.10.Sound 15.mp3
+I (6184) MusicPlayer: MP3 : Mulatos/elvis amy.11.Sound 16.mp3
+I (6190) MusicPlayer: MP3 : Mulatos/elvis classic.01.Sound 01.mp3
+I (6196) MusicPlayer: MP3 : Mulatos/elvis classic.03.Sound 03.mp3
+I (6202) MusicPlayer: MP3 : Mulatos/elvis classic.05.Sound 05.mp3
+I (6207) MusicPlayer: MP3 : Mulatos/elvis classic.07.Sound 07.mp3
+I (6213) MusicPlayer: MP3 : Mulatos/elvis classic.08.Sound 08.mp3
+I (6219) MusicPlayer: MP3 : Mulatos/elvis classic.09.Sound 09.mp3
+I (6225) MusicPlayer: MP3 : Mulatos/Engelbert Humperdinck - A Man Without Love.mp3
+I (6232) MusicPlayer: MP3 : Mulatos/Engem_nem_lehet.mp3
+I (6237) MusicPlayer: MP3 : Mulatos/Enrique Iglesias - Bailamos.mp3
+I (6243) MusicPlayer: MP3 : Mulatos/Eric Clapton - Layla.mp3
+I (6248) MusicPlayer: MP3 : Mulatos/Eric Clapton - Nobody .mp3
+I (6254) MusicPlayer: MP3 : Mulatos/Eros Ramazzotti - Cosas de la Vida (Can't Stop Thinking of You).mp3
+I (6263) MusicPlayer: MP3 : Mulatos/Everlast.mp3
+I (6267) MusicPlayer: MP3 : Mulatos/Everybody Hurts.mp3
+I (6272) MusicPlayer: MP3 : Mulatos/Falco - Der Kommisar.mp3
+I (6278) MusicPlayer: MP3 : Mulatos/Falco - Ganz Wien.mp3
+I (6283) MusicPlayer: MP3 : Mulatos/Feel.mp3
+I (6287) MusicPlayer: MP3 : Mulatos/Felicita.mp3
+I (6291) MusicPlayer: MP3 : Mulatos/Felkel� nap.mp3
+I (6296) MusicPlayer: MP3 : Mulatos/Flashback.mp3
+I (6300) MusicPlayer: MP3 : Mulatos/floorboard.03.Sound 04.mp3
+I (6306) MusicPlayer: MP3 : Mulatos/floorboard.04.Sound 05.mp3
+I (6311) MusicPlayer: MP3 : Mulatos/floorboard.05.Sound 06.mp3
+I (6317) MusicPlayer: MP3 : Mulatos/floorst.01.Sound 01.mp3
+I (6322) MusicPlayer: MP3 : Mulatos/floorst.02.Sound 03.mp3
+I (6328) MusicPlayer: MP3 : Mulatos/floorst.03.Sound 04.mp3
+I (6333) MusicPlayer: MP3 : Mulatos/floorst.04.Sound 05.mp3
+I (6338) MusicPlayer: MP3 : Mulatos/Frank Sinatra - Strangers In The Night.mp3
+I (6345) MusicPlayer: MP3 : Mulatos/fredie ragged.02.Sound 04.mp3
+I (6351) MusicPlayer: MP3 : Mulatos/fredie ragged.03.Sound 05.mp3
+I (6357) MusicPlayer: MP3 : Mulatos/fredie ragged.04.Sound 07.mp3
+I (6363) MusicPlayer: MP3 : Mulatos/fredie ragged.05.Sound 08.mp3
+I (6368) MusicPlayer: MP3 : Mulatos/fredie ragged.06.Sound 09.mp3
+I (6374) MusicPlayer: MP3 : Mulatos/fredie ragged.07.Sound 10.mp3
+I (6380) MusicPlayer: MP3 : Mulatos/fredie ragged.08.Sound 11.mp3
+I (6386) MusicPlayer: MP3 : Mulatos/fredie ragged.09.Sound 12.mp3
+I (6392) MusicPlayer: MP3 : Mulatos/fredie ragged.10.Sound 13.mp3
+I (6397) MusicPlayer: MP3 : Mulatos/funk disco.01.Sound 01.mp3
+I (6403) MusicPlayer: MP3 : Mulatos/funk disco.03.Sound 03.mp3
+I (6409) MusicPlayer: MP3 : Mulatos/funk disco.05.Sound 05.mp3
+I (6414) MusicPlayer: MP3 : Mulatos/funk disco.07.Sound 07.mp3
+I (6420) MusicPlayer: MP3 : Mulatos/funk disco.09.Sound 09.mp3
+I (6425) MusicPlayer: MP3 : Mulatos/funk disco.10.Sound 10.mp3
+I (6431) MusicPlayer: MP3 : Mulatos/funk disco.12.Sound 12.mp3
+I (6436) MusicPlayer: MP3 : Mulatos/funk disco.14.Sound 14.mp3
+I (6442) MusicPlayer: MP3 : Mulatos/funk soul bass.03.Sound 04.mp3
+I (6448) MusicPlayer: MP3 : Mulatos/funk soul bass.04.n�vtelen.mp3
+I (6454) MusicPlayer: MP3 : Mulatos/funk soul bass.05.Sound 05.mp3
+I (6460) MusicPlayer: MP3 : Mulatos/funk soul bass.06.Sound 06.mp3
+I (6466) MusicPlayer: MP3 : Mulatos/funk soul bass.07.Sound 07.mp3
+I (6471) MusicPlayer: MP3 : Mulatos/funk soul bass.08.Sound 08.mp3
+I (6477) MusicPlayer: MP3 : Mulatos/funk soul bass.09.n�vtelen.mp3
+I (6483) MusicPlayer: MP3 : Mulatos/funk soul bass.10.Sound 09.mp3
+I (6489) MusicPlayer: MP3 : Mulatos/funk soul bass.11.Sound 10.mp3
+I (6495) MusicPlayer: MP3 : Mulatos/Funky Firefly - Step into the Groove.mp3
+I (6502) MusicPlayer: MP3 : Mulatos/George Jones - Amazing Grace.mp3
+I (6508) MusicPlayer: MP3 : Mulatos/Gipsy Kings - Volare (Afro House 2026 Remix)  _ ZUNARA.mp3
+I (6516) MusicPlayer: MP3 : Mulatos/gold disco.01.n�vtelen.mp3
+I (6522) MusicPlayer: MP3 : Mulatos/gold disco.02.n�vtelen.mp3
+I (6527) MusicPlayer: MP3 : Mulatos/Grace Jones - I'm Not Perfect (But I'm Perfect For You).mp3
+I (6536) MusicPlayer: MP3 : Mulatos/Grace Jones - My Jamaican Guy.mp3
+I (6542) MusicPlayer: MP3 : Mulatos/grace jones - strange(1).mp3
+I (6548) MusicPlayer: MP3 : Mulatos/Hasta_manana.mp3
+I (6552) MusicPlayer: MP3 : Mulatos/Hey na.mp3
+I (6556) MusicPlayer: MP3 : Mulatos/Hotel California .mp3
+I (6562) MusicPlayer: MP3 : Mulatos/Hotel Costes - Grace Jones - Libertango.mp3
+I (6569) MusicPlayer: MP3 : Mulatos/Hotel_Menthol.mp3
+I (6573) MusicPlayer: MP3 : Mulatos/I Shot The Sherif.mp3
+I (6578) MusicPlayer: MP3 : Mulatos/I Wanna Wish.mp3
+I (6583) MusicPlayer: MP3 : Mulatos/Iam Tongi - Why Kiki_.mp3
+I (6589) MusicPlayer: MP3 : Mulatos/Isztambul.mp3
+I (6593) MusicPlayer: MP3 : Mulatos/ital mafia.mp3
+I (6598) MusicPlayer: MP3 : Mulatos/Janos_legyen.mp3
+I (6602) MusicPlayer: MP3 : Mulatos/Jason Derulo �s Jawsh 685 - Savage Love (Laxed - Siren Beat).mp3
+I (6611) MusicPlayer: MP3 : Mulatos/jaxson blue.01.Sound 01.mp3
+I (6617) MusicPlayer: MP3 : Mulatos/jaxson blue.02.Sound 02.mp3
+I (6622) MusicPlayer: MP3 : Mulatos/jaxson blue.03.Sound 04.mp3
+I (6628) MusicPlayer: MP3 : Mulatos/jaxson blue.04.Sound 05.mp3
+I (6634) MusicPlayer: MP3 : Mulatos/Jerusalema (Afro House Remix 2026) Master KG - Pure Emotional Tension & Heavy Bass.mp3
+I (6645) MusicPlayer: MP3 : Mulatos/Joe Cocker - Across from Midnight.mp3
+I (6651) MusicPlayer: MP3 : Mulatos/Joe Cocker - N'Oubliez Jamais.mp3
+I (6657) MusicPlayer: MP3 : Mulatos/Joe Cocker - Tonight.mp3
+I (6662) MusicPlayer: MP3 : Mulatos/Jose Feliciano - Light My Fire.mp3
+I (6669) MusicPlayer: MP3 : Mulatos/Jos� Feliciano - Que Quieres Tu De Mi.mp3
+I (6676) MusicPlayer: MP3 : Mulatos/jott_veled_a_nyar.mp3
+I (6681) MusicPlayer: MP3 : Mulatos/Julio Iglesias - Natalie.Mp3
+I (6686) MusicPlayer: MP3 : Mulatos/Just An Illusion.mp3
+I (6691) MusicPlayer: MP3 : Mulatos/J�g dupla whiskeyvel.mp3
+I (6697) MusicPlayer: MP3 : Mulatos/J�l csin�ld.mp3
+I (6701) MusicPlayer: MP3 : Mulatos/Kaoma - Lambada _ Afro Kairo Remix.mp3
+I (6708) MusicPlayer: MP3 : Mulatos/Katie Melua - Wonderful Life.mp3
+I (6714) MusicPlayer: MP3 : Mulatos/Kelis trick me.mp3
+I (6719) MusicPlayer: MP3 : Mulatos/Kelly Family - Fell In Love With An Alien.mp3
+I (6726) MusicPlayer: MP3 : Mulatos/KIK�T�K.MP3
+I (6730) MusicPlayer: MP3 : Mulatos/Kisl�ny, add a kezed.mp3
+I (6736) MusicPlayer: MP3 : Mulatos/kool & the gang x Whitney Houston x Barry White - Cherish This Higher Love (Mashup by felix errera).mp3
+I (6748) MusicPlayer: MP3 : Mulatos/K�sza sz�l.mp3
+I (6753) MusicPlayer: MP3 : Mulatos/L' Italiano.mp3
+I (6757) MusicPlayer: MP3 : Mulatos/lass rock.mp3
+I (6762) MusicPlayer: MP3 : Mulatos/Last Dance.mp3
+I (6766) MusicPlayer: MP3 : Mulatos/latin blues.01.Sound 01.mp3
+I (6772) MusicPlayer: MP3 : Mulatos/latin blues.02.Sound 02.mp3
+I (6777) MusicPlayer: MP3 : Mulatos/latin blues.03.Sound 05.mp3
+I (6783) MusicPlayer: MP3 : Mulatos/latin blues.04.Sound 06.mp3
+I (6789) MusicPlayer: MP3 : Mulatos/latin blues.05.Sound 07.mp3
+I (6794) MusicPlayer: MP3 : Mulatos/latin blues.06.Sound 09.mp3
+I (6800) MusicPlayer: MP3 : Mulatos/latin blues.07.Sound 10.mp3
+I (6806) MusicPlayer: MP3 : Mulatos/latin blues.08.Sound 11.mp3
+I (6811) MusicPlayer: MP3 : Mulatos/latin blues.09.Sound 13.mp3
+I (6817) MusicPlayer: MP3 : Mulatos/latin blues.10.Sound 15.mp3
+I (6823) MusicPlayer: MP3 : Mulatos/Let me go.mp3
+I (6827) MusicPlayer: MP3 : Mulatos/Light My Fire.mp3
+I (6832) MusicPlayer: MP3 : Mulatos/Louis Armstrong - Hello, Dolly! (At The BBC).mp3
+I (6839) MusicPlayer: MP3 : Mulatos/Love A Woman.mp3
+I (6844) MusicPlayer: MP3 : Mulatos/Love me do.mp3
+I (6848) MusicPlayer: MP3 : Mulatos/Love Posion # 9.mp3
+I (6853) MusicPlayer: MP3 : Mulatos/lovesong.01.Sound 01.mp3
+I (6859) MusicPlayer: MP3 : Mulatos/lovesong.02.Sound 02.mp3
+I (6864) MusicPlayer: MP3 : Mulatos/lovesong.03.Sound 03.mp3
+I (6869) MusicPlayer: MP3 : Mulatos/lovesong.04.Sound 04.mp3
+I (6875) MusicPlayer: MP3 : Mulatos/lovesong.05.Sound 05.mp3
+I (6880) MusicPlayer: MP3 : Mulatos/lovesong.06.Sound 06.mp3
+I (6886) MusicPlayer: MP3 : Mulatos/lovesong.07.Sound 07.mp3
+I (6891) MusicPlayer: MP3 : Mulatos/lovesong.08.Sound 09.mp3
+I (6896) MusicPlayer: MP3 : Mulatos/lovesong.09.Sound 10.mp3
+I (6902) MusicPlayer: MP3 : Mulatos/lovesong.10.Sound 11.mp3
+I (6907) MusicPlayer: MP3 : Mulatos/lovesong.11.Sound 12.mp3
+I (6913) MusicPlayer: MP3 : Mulatos/lovesong.12.Sound 15.mp3
+I (6918) MusicPlayer: MP3 : Mulatos/lovesong.13.Sound 16.mp3
+I (6923) MusicPlayer: MP3 : Mulatos/lovesong.14.Sound 17.mp3
+I (6929) MusicPlayer: MP3 : Mulatos/lovesong.15.Sound 22.mp3
+I (6934) MusicPlayer: MP3 : Mulatos/lovesong.16.Sound 24.mp3
+I (6939) MusicPlayer: MP3 : Mulatos/lovesong.17.Sound 25.mp3
+I (6945) MusicPlayer: MP3 : Mulatos/lovesong.18.Sound 28.mp3
+I (6950) MusicPlayer: MP3 : Mulatos/lovesong.19.Sound 29.mp3
+I (6956) MusicPlayer: MP3 : Mulatos/lovesong.20.Sound 32.mp3
+I (6961) MusicPlayer: MP3 : Mulatos/lovesong.21.Sound 33.mp3
+I (6966) MusicPlayer: MP3 : Mulatos/lovesong.22.Sound 35.mp3
+I (6972) MusicPlayer: MP3 : Mulatos/lovesong.23.Sound 36.mp3
+I (6977) MusicPlayer: MP3 : Mulatos/lovesong.24.Sound 39.mp3
+I (6982) MusicPlayer: MP3 : Mulatos/lovesong.25.Sound 41.mp3
+I (6988) MusicPlayer: MP3 : Mulatos/lovesong.26.Sound 42.mp3
+I (6993) MusicPlayer: MP3 : Mulatos/lovesong.27.Sound 44.mp3
+I (6999) MusicPlayer: MP3 : Mulatos/Ludacris - Get Back 1.mp3
+I (7004) MusicPlayer: MP3 : Mulatos/Lunariae - I CARRY THE WIND WITH ME.mp3
+I (7011) MusicPlayer: MP3 : Mulatos/MACARE~1.MP3
+I (7015) MusicPlayer: MP3 : Mulatos/Made in Hungaria.mp3
+I (7020) MusicPlayer: MP3 : Mulatos/Mamma Maria.MP3
+I (7025) MusicPlayer: MP3 : Mulatos/MARIA DEEP - California Gold (Remix) [2026].mp3
+I (7032) MusicPlayer: MP3 : Mulatos/Marina Sway - WHERE HAVE YOU BEEN ALL MY LIFE _ Can a Complete Stranger Feel Like Home_ _ Marina Sway.mp3
+I (7045) MusicPlayer: MP3 : Mulatos/Marina.mp3
+I (7049) MusicPlayer: MP3 : Mulatos/MARINA~1.MP3
+I (7053) MusicPlayer: MP3 : Mulatos/Master KG - Jerusalema (Nomcebo Zikode r�szv�tel�vel).mp3
+I (7061) MusicPlayer: MP3 : Mulatos/Megol a vagy.mp3
+I (7066) MusicPlayer: MP3 : Mulatos/memori midnight.01.Sound 01.mp3
+I (7072) MusicPlayer: MP3 : Mulatos/memori midnight.02.n�vtelen.mp3
+I (7078) MusicPlayer: MP3 : Mulatos/memori midnight.03.Sound 02.mp3
+I (7084) MusicPlayer: MP3 : Mulatos/memori midnight.04.n�vtelen.mp3
+I (7090) MusicPlayer: MP3 : Mulatos/memori midnight.05.Sound 03.mp3
+I (7096) MusicPlayer: MP3 : Mulatos/memori midnight.06.Sound 04.mp3
+I (7102) MusicPlayer: MP3 : Mulatos/memori midnight.07.n�vtelen.mp3
+I (7108) MusicPlayer: MP3 : Mulatos/memori midnight.08.n�vtelen.mp3
+I (7114) MusicPlayer: MP3 : Mulatos/memori midnight.09.Sound 05.mp3
+I (7120) MusicPlayer: MP3 : Mulatos/memori midnight.10.Sound 06.mp3
+I (7126) MusicPlayer: MP3 : Mulatos/memori midnight.11.Sound 07.mp3
+I (7132) MusicPlayer: MP3 : Mulatos/Michael Bubl� - Feeling Good (Live from Madison Square Garden).mp3
+I (7141) MusicPlayer: MP3 : Mulatos/Michael Bubl� - Sway.mp3
+I (7146) MusicPlayer: MP3 : Mulatos/Micsoda ig�nyek!.mp3
+I (7151) MusicPlayer: MP3 : Mulatos/Micsoda_buli.mp3
+I (7156) MusicPlayer: MP3 : Mulatos/Modern Talking - Cheri Cheri Lady (KRX5 Remix) - What If It Got A Vocal Trance Twist_.mp3
+I (7167) MusicPlayer: MP3 : Mulatos/Morgan Luna - A Man Called Liberty _ Blues Music _ Memphis Blues.mp3
+I (7176) MusicPlayer: MP3 : Mulatos/Murray Head - Damned For All Time.mp3
+I (7183) MusicPlayer: MP3 : Mulatos/Music and lights.mp3
+I (7188) MusicPlayer: MP3 : Mulatos/na Elpattant 2 h�r.mp3
+I (7193) MusicPlayer: MP3 : Mulatos/Napf�ny a j�gen.mp3
+I (7198) MusicPlayer: MP3 : Mulatos/Nat King Cole - Fascination.mp3
+I (7204) MusicPlayer: MP3 : Mulatos/Nat King Cole - L-O-V-E.mp3
+I (7210) MusicPlayer: MP3 : Mulatos/Nat King Cole - Nature Boy.mp3
+I (7216) MusicPlayer: MP3 : Mulatos/Ne Gondold.mp3
+I (7220) MusicPlayer: MP3 : Mulatos/Nekem minden siker�l.mp3
+I (7225) MusicPlayer: MP3 : Mulatos/nem_tudhatod.mp3
+I (7230) MusicPlayer: MP3 : Mulatos/New York.mp3
+I (7234) MusicPlayer: MP3 : Mulatos/non stop soul.01.Sound 02.mp3
+I (7240) MusicPlayer: MP3 : Mulatos/non stop soul.02.Sound 04.mp3
+I (7246) MusicPlayer: MP3 : Mulatos/non stop soul.03.Sound 06.mp3
+I (7252) MusicPlayer: MP3 : Mulatos/non stop soul.04.Sound 08.mp3
+I (7258) MusicPlayer: MP3 : Mulatos/non stop soul.05.Sound 09.mp3
+I (7264) MusicPlayer: MP3 : Mulatos/non stop soul.06.Sound 10.mp3
+I (7269) MusicPlayer: MP3 : Mulatos/non stop soul.07.Sound 12.mp3
+I (7275) MusicPlayer: MP3 : Mulatos/non stop soul.08.Sound 14.mp3
+I (7281) MusicPlayer: MP3 : Mulatos/nora eric.01.Sound 05.mp3
+I (7286) MusicPlayer: MP3 : Mulatos/nora eric.02.Sound 07.mp3
+I (7292) MusicPlayer: MP3 : Mulatos/nora eric.03.Sound 14.mp3
+I (7297) MusicPlayer: MP3 : Mulatos/nora eric.04.Sound 17.mp3
+I (7303) MusicPlayer: MP3 : Mulatos/nora eric.05.Sound 21.mp3
+I (7308) MusicPlayer: MP3 : Mulatos/nora eric.06.Sound 25.mp3
+I (7314) MusicPlayer: MP3 : Mulatos/nora eric.07.Sound 30.mp3
+I (7319) MusicPlayer: MP3 : Mulatos/nora eric.08.Sound 33.mp3
+I (7325) MusicPlayer: MP3 : Mulatos/nora eric.09.Sound 37.mp3
+I (7330) MusicPlayer: MP3 : Mulatos/nora eric.10.Sound 40.mp3
+I (7336) MusicPlayer: MP3 : Mulatos/nora eric.11.Sound 47.mp3
+I (7341) MusicPlayer: MP3 : Mulatos/nora eric.12.Sound 49.mp3
+I (7347) MusicPlayer: MP3 : Mulatos/nora eric.13.Sound 52.mp3
+I (7352) MusicPlayer: MP3 : Mulatos/nora eric.14.Sound 57.mp3
+I (7357) MusicPlayer: MP3 : Mulatos/nora eric.15.Sound 61.mp3
+I (7363) MusicPlayer: MP3 : Mulatos/N�zz Az �g Fel�.mp3
+I (7368) MusicPlayer: MP3 : Mulatos/Oh, kisle�ny.mp3
+I (7373) MusicPlayer: MP3 : Mulatos/Paul Anka - Diana.mp3
+I (7378) MusicPlayer: MP3 : Mulatos/Paul Anka - Put Your Head On My Shoulder.mp3
+I (7385) MusicPlayer: MP3 : Mulatos/Pearl Jam - Even Flow.mp3
+I (7390) MusicPlayer: MP3 : Mulatos/Pedro_kocsmaja.mp3
+I (7395) MusicPlayer: MP3 : Mulatos/Piramis - Ha volna ket eletem.mp3
+I (7401) MusicPlayer: MP3 : Mulatos/Piramis - Kell hogy v�rj.mp3
+I (7407) MusicPlayer: MP3 : Mulatos/Piramis - Mi�rt nincs k�t �letem.mp3
+I (7414) MusicPlayer: MP3 : Mulatos/piramis - t�l volt h� esett.mp3
+I (7420) MusicPlayer: MP3 : Mulatos/Please, Release Me.mp3
+I (7425) MusicPlayer: MP3 : Mulatos/Por el amor de una mujer.mp3
+I (7431) MusicPlayer: MP3 : Mulatos/Potion Number Nine.mp3
+I (7436) MusicPlayer: MP3 : Mulatos/Putting on the Ritz.mp3
+I (7441) MusicPlayer: MP3 : Mulatos/P�ld�ul te.mp3
+I (7445) MusicPlayer: MP3 : Mulatos/REM-EV~1.MP3
+I (7450) MusicPlayer: MP3 : Mulatos/RICCHI~1.MP3
+I (7454) MusicPlayer: MP3 : Mulatos/Rihanna - Love On The Brain.mp3
+I (7460) MusicPlayer: MP3 : Mulatos/Robbie Williams - Feel.mp3
+I (7466) MusicPlayer: MP3 : Mulatos/Robbie Williams - Track 2.mp3
+I (7472) MusicPlayer: MP3 : Mulatos/Roxette - It Must Have Been Love.mp3
+I (7478) MusicPlayer: MP3 : Mulatos/Roxy Music - The Best of Roxy Music - 1 - Avalon.mp3
+I (7486) MusicPlayer: MP3 : Mulatos/Roxy Music - The Best of Roxy Music - 2 - More than This.mp3
+I (7494) MusicPlayer: MP3 : Mulatos/Roy Orbison - The Very Best Of Roy Orbison - 02 - You Got It.mp3
+I (7503) MusicPlayer: MP3 : Mulatos/Roy Orbison - The Very Best Of Roy Orbison - 10 - Blue Bayou.mp3
+I (7512) MusicPlayer: MP3 : Mulatos/Roy Orbison - The Very Best Of Roy Orbison - 12 - California Blue.mp3
+I (7521) MusicPlayer: MP3 : Mulatos/Ruzsa Magdolna - Most elsz (Mate Peter).mp3
+I (7528) MusicPlayer: MP3 : Mulatos/Sade - The Weight of Flowers (Style Mix, New 2026).mp3
+I (7536) MusicPlayer: MP3 : Mulatos/SANDRA~1.MP3
+I (7541) MusicPlayer: MP3 : Mulatos/Santana  Smooth.mp3
+I (7545) MusicPlayer: MP3 : Mulatos/Santana - Maria Maria.mp3
+I (7551) MusicPlayer: MP3 : Mulatos/Sessions on the Green - I Don't Mind the Rain (Ruby Carlisle r�szv�tel�vel).mp3
+I (7561) MusicPlayer: MP3 : Mulatos/Sessions on the Green - There it Is (Isaac B. Cole r�szv�tel�vel).mp3
+I (7571) MusicPlayer: MP3 : Mulatos/SHESMI~1.MP3
+I (7575) MusicPlayer: MP3 : Mulatos/Siggente - Love's Canon (Sade Q r�szv�tel�vel).mp3
+I (7582) MusicPlayer: MP3 : Mulatos/Spanish Eyes.mp3
+I (7587) MusicPlayer: MP3 : Mulatos/Staind - Epiphany.mp3
+I (7592) MusicPlayer: MP3 : Mulatos/Staind - Outside.mp3
+I (7597) MusicPlayer: MP3 : Mulatos/Staind - So Far Away.mp3
+I (7603) MusicPlayer: MP3 : Mulatos/Stairway to Heaven _ Soft Blues Rock Song _ Original Composition _ Inspired by Chris Rea.mp3
+I (7614) MusicPlayer: MP3 : Mulatos/Stand By Me.mp3
+I (7618) MusicPlayer: MP3 : Mulatos/Steve Selecta - Just a Kiss.mp3
+I (7625) MusicPlayer: MP3 : Mulatos/Stevie & Carlos.mp3
+I (7629) MusicPlayer: MP3 : Mulatos/Stop.mp3
+I (7633) MusicPlayer: MP3 : Mulatos/STUMBL~1.MP3
+I (7638) MusicPlayer: MP3 : Mulatos/Susu bolonds�g.mp3
+I (7643) MusicPlayer: MP3 : Mulatos/Szereted-e m�g.mp3
+I (7647) MusicPlayer: MP3 : Mulatos/Szeretni bolondul�sig.mp3
+I (7653) MusicPlayer: MP3 : Mulatos/Szexbomba_rumba.mp3
+I (7658) MusicPlayer: MP3 : Mulatos/tango.mp3
+I (7662) MusicPlayer: MP3 : Mulatos/The Kelly Family - I Love You I Want You.mp3
+I (7669) MusicPlayer: MP3 : Mulatos/TibFUNK - Your'e The Only One I See.mp3
+I (7676) MusicPlayer: MP3 : Mulatos/timeless.01.Sound 01.mp3
+I (7681) MusicPlayer: MP3 : Mulatos/timeless.02.Sound 02.mp3
+I (7687) MusicPlayer: MP3 : Mulatos/timeless.03.Sound 03.mp3
+I (7692) MusicPlayer: MP3 : Mulatos/timeless.04.Sound 04.mp3
+I (7697) MusicPlayer: MP3 : Mulatos/timeless.05.Sound 06.mp3
+I (7703) MusicPlayer: MP3 : Mulatos/timeless.06.n�vtelen.mp3
+I (7708) MusicPlayer: MP3 : Mulatos/timeless.07.Sound 09.mp3
+I (7713) MusicPlayer: MP3 : Mulatos/timeless.08.Sound 10.mp3
+I (7719) MusicPlayer: MP3 : Mulatos/Tom Novy - take it - Official Video (HQ).mp3
+I (7726) MusicPlayer: MP3 : Mulatos/Tonight.mp3
+I (7730) MusicPlayer: MP3 : Mulatos/Toto L' Italiano.mp3
+I (7735) MusicPlayer: MP3 : Mulatos/tracx.mp3
+I (7739) MusicPlayer: MP3 : Mulatos/Twist and Shout.mp3
+I (7744) MusicPlayer: MP3 : Mulatos/UB40 - HAPPINESS IS SIMPLE.mp3
+I (7750) MusicPlayer: MP3 : Mulatos/ultimate funk.01.n�vtelen.mp3
+I (7756) MusicPlayer: MP3 : Mulatos/ultimate funk.02.n�vtelen.mp3
+I (7762) MusicPlayer: MP3 : Mulatos/ultimate funk.03.n�vtelen.mp3
+I (7768) MusicPlayer: MP3 : Mulatos/ultimate funk.04.n�vtelen.mp3
+I (7774) MusicPlayer: MP3 : Mulatos/ultimate funk.05.n�vtelen.mp3
+I (7779) MusicPlayer: MP3 : Mulatos/ultimate funk.06.n�vtelen.mp3
+I (7785) MusicPlayer: MP3 : Mulatos/ultimate funk.07.n�vtelen.mp3
+I (7791) MusicPlayer: MP3 : Mulatos/ultimate funk.08.n�vtelen.mp3
+I (7797) MusicPlayer: MP3 : Mulatos/ultimate funk.09.n�vtelen.mp3
+I (7803) MusicPlayer: MP3 : Mulatos/ultimate funk.10.n�vtelen.mp3
+I (7808) MusicPlayer: MP3 : Mulatos/ultimate funk.11.n�vtelen.mp3
+I (7814) MusicPlayer: MP3 : Mulatos/ultimate funk.12.n�vtelen.mp3
+I (7820) MusicPlayer: MP3 : Mulatos/ultimate funk.13.n�vtelen.mp3
+I (7826) MusicPlayer: MP3 : Mulatos/Villanegra.mp3
+I (7830) MusicPlayer: MP3 : Mulatos/What's Up.mp3
+I (7835) MusicPlayer: MP3 : Mulatos/�n �des Katink�m.mp3
+I (7840) MusicPlayer: MP3 : Mulatos/�RZ�M_~1.MP3
+I (7844) MusicPlayer: MP3 : rockabilly/50 rocky.01.Sound 01.mp3
+I (7850) MusicPlayer: MP3 : rockabilly/50 rocky.02.Sound 02.mp3
+I (7855) MusicPlayer: MP3 : rockabilly/50 rocky.03.Sound 03.mp3
+I (7861) MusicPlayer: MP3 : rockabilly/50 rocky.04.Sound 04.mp3
+I (7867) MusicPlayer: MP3 : rockabilly/50 rocky.05.Sound 05.mp3
+I (7872) MusicPlayer: MP3 : rockabilly/50 rocky.06.Sound 06.mp3
+I (7878) MusicPlayer: MP3 : rockabilly/50 rocky.07.Sound 07.mp3
+I (7884) MusicPlayer: MP3 : rockabilly/50 rocky.08.Sound 08.mp3
+I (7889) MusicPlayer: MP3 : rockabilly/50 rocky.09.Sound 09.mp3
+I (7895) MusicPlayer: MP3 : rockabilly/50 rocky.10.Sound 10.mp3
+I (7901) MusicPlayer: MP3 : rockabilly/50 rocky.11.Sound 11.mp3
+I (7906) MusicPlayer: MP3 : rockabilly/50 rocky.12.Sound 12.mp3
+I (7912) MusicPlayer: MP3 : rockabilly/50 rocky.13.Sound 13.mp3
+I (7918) MusicPlayer: MP3 : rockabilly/50 rocky.14.Sound 14.mp3
+I (7923) MusicPlayer: MP3 : rockabilly/50 rocky.15.Sound 15.mp3
+I (7929) MusicPlayer: MP3 : rockabilly/50 rocky.16.Sound 16.mp3
+I (7934) MusicPlayer: MP3 : rockabilly/50 rocky.17.Sound 17.mp3
+I (7940) MusicPlayer: MP3 : rockabilly/50 rocky.18.Sound 18.mp3
+I (7946) MusicPlayer: MP3 : rockabilly/50 rocky.19.Sound 19.mp3
+I (7951) MusicPlayer: MP3 : rockabilly/rock classic.01.n�vtelen.mp3
+I (7957) MusicPlayer: MP3 : rockabilly/rock classic.02.n�vtelen.mp3
+I (7963) MusicPlayer: MP3 : rockabilly/rock classic.03.n�vtelen.mp3
+I (7969) MusicPlayer: MP3 : rockabilly/rock classic.04.n�vtelen.mp3
+I (7975) MusicPlayer: MP3 : rockabilly/rock classic.05.Sound 01.mp3
+I (7981) MusicPlayer: MP3 : rockabilly/rock classic.06.n�vtelen.mp3
+I (7987) MusicPlayer: MP3 : rockabilly/rock classic.07.n�vtelen.mp3
+I (7993) MusicPlayer: MP3 : rockabilly/rock classic.08.n�vtelen.mp3
+I (7999) MusicPlayer: MP3 : rockabilly/rock classic.09.n�vtelen.mp3
+I (8005) MusicPlayer: MP3 : rockabilly/rock classic.10.n�vtelen.mp3
+I (8011) MusicPlayer: MP3 : rockabilly/rock classic.11.n�vtelen.mp3
+I (8017) MusicPlayer: MP3 : rockabilly/rock classic.12.n�vtelen.mp3
+I (8023) MusicPlayer: MP3 : rockabilly/rock classic.13.n�vtelen.mp3
+I (8029) MusicPlayer: MP3 : rockabilly/Rock_and_roll_party.mp3
+I (8035) MusicPlayer: MP3 : rockabilly/rockabilly.01.n�vtelen.mp3
+I (8041) MusicPlayer: MP3 : rockabilly/rockabilly.02.n�vtelen.mp3
+I (8046) MusicPlayer: MP3 : rockabilly/rockabilly.03.n�vtelen.mp3
+I (8052) MusicPlayer: MP3 : rockabilly/rockabilly.04.n�vtelen.mp3
+I (8058) MusicPlayer: MP3 : rockabilly/rockabilly.05.Sound 01.mp3
+I (8064) MusicPlayer: MP3 : rockabilly/rockabilly.06.n�vtelen.mp3
+I (8070) MusicPlayer: MP3 : rockabilly/rockabilly.07.n�vtelen.mp3
+I (8075) MusicPlayer: MP3 : rockabilly/rockabilly.08.n�vtelen.mp3
+I (8081) MusicPlayer: MP3 : rockabilly/rockabilly.09.n�vtelen.mp3
+I (8087) MusicPlayer: MP3 : rockabilly/rockabilly.10.n�vtelen.mp3
+I (8093) MusicPlayer: MP3 : rockabilly/rockabilly.11.n�vtelen.mp3
+I (8099) MusicPlayer: MP3 : rockabilly/rockabilly.12.n�vtelen.mp3
+I (8105) MusicPlayer: MP3 : rockabilly/rockabilly.13.n�vtelen.mp3
+I (8110) MusicPlayer: MP3 : rockabilly/rockabilly.14.n�vtelen.mp3
+I (8116) MusicPlayer: MP3 : rockabilly/rockabilly.15.Sound 02.mp3
+I (8122) MusicPlayer: MP3 : rockabilly/rockabilly.16.n�vtelen.mp3
+I (8128) MusicPlayer: MP3 : rockabilly/rockabilly.17.n�vtelen.mp3
+I (8134) MusicPlayer: MP3 : rockabilly/rockabilly.18.n�vtelen.mp3
+I (8139) MusicPlayer: MP3 : rockabilly/rockabilly.19.Sound 03.mp3
+I (8145) MusicPlayer: MP3 : rockabilly/rockabilly.20.n�vtelen.mp3
+I (8151) MusicPlayer: MP3 : rockabilly/rockabilly.21.n�vtelen.mp3
+I (8157) MusicPlayer: MP3 : rockabilly/rockabilly.22.n�vtelen.mp3
+I (8163) MusicPlayer: MP3 : rockabilly/rockabilly.23.n�vtelen.mp3
+I (8169) MusicPlayer: MP3 : rockabilly/roll.01.Sound 01.mp3
+I (8174) MusicPlayer: MP3 : rockabilly/roll.02.Sound 02.mp3
+I (8179) MusicPlayer: MP3 : rockabilly/roll.03.Sound 03.mp3
+I (8184) MusicPlayer: MP3 : rockabilly/roll.04.Sound 04.mp3
+I (8190) MusicPlayer: MP3 : rockabilly/roll.05.Sound 05.mp3
+I (8195) MusicPlayer: MP3 : rockabilly/roll.06.Sound 06.mp3
+I (8200) MusicPlayer: MP3 : rockabilly/roll.07.Sound 07.mp3
+I (8205) MusicPlayer: MP3 : rockabilly/roll.08.Sound 08.mp3
+I (8211) MusicPlayer: MP3 : rockabilly/roll.09.Sound 09.mp3
+I (8216) MusicPlayer: MP3 : rockabilly/roll.10.Sound 10.mp3
+I (8221) MusicPlayer: MP3 : rockabilly/roll.11.Sound 11.mp3
+I (8227) MusicPlayer: MP3 : rockabilly/roll.12.Sound 12.mp3
+I (8232) MusicPlayer: MP3 : rockabilly/roll.13.Sound 13.mp3
+I (8237) MusicPlayer: MP3 : rockabilly/roll.14.Sound 14.mp3
+I (8243) MusicPlayer: MP3 : rockabilly/roll.15.Sound 15.mp3
+I (8248) MusicPlayer: MP3 : rockabilly/roll.16.Sound 16.mp3
+I (8253) MusicPlayer: MP3 : rockabilly/roll.17.Sound 17.mp3
+I (8258) MusicPlayer: MP3 : rockabilly/roll.18.Sound 18.mp3
+I (8264) MusicPlayer: MP3 : rockabilly/roll.19.Sound 19.mp3
+I (8269) MusicPlayer: MP3 : rockabilly/rollerrock.01.Sound 01.mp3
+I (8275) MusicPlayer: MP3 : rockabilly/rollerrock.02.Sound 02.mp3
+I (8281) MusicPlayer: MP3 : rockabilly/rollerrock.03.Sound 03.mp3
+I (8287) MusicPlayer: MP3 : rockabilly/rollerrock.04.n�vtelen.mp3
+I (8292) MusicPlayer: MP3 : rockabilly/rollerrock.05.Sound 04.mp3
+I (8298) MusicPlayer: MP3 : rockabilly/rollerrock.06.n�vtelen.mp3
+I (8304) MusicPlayer: MP3 : rockabilly/rollerrock.07.Sound 05.mp3
+I (8310) MusicPlayer: MP3 : rockabilly/rollerrock.08.Sound 06.mp3
+I (8316) MusicPlayer: MP3 : rockabilly/rollerrock.09.Sound 07.mp3
+I (8321) MusicPlayer: MP3 : rockabilly/rollerrock.10.Sound 08.mp3
+I (8327) MusicPlayer: MP3 : rockabilly/rollerrock.11.Sound 09.mp3
+I (8333) MusicPlayer: MP3 : rockabilly/rollerrock.12.Sound 10.mp3
+I (8339) MusicPlayer: MP3 : rockabilly/rollerrock.13.Sound 11.mp3
+I (8345) MusicPlayer: MP3 : rockabilly/rollerrock.14.Sound 12.mp3
+I (8351) MusicPlayer: MP3 : rockabilly/rollerrock.15.n�vtelen.mp3
+I (8356) MusicPlayer: MP3 : rockabilly/rollerrock.16.n�vtelen.mp3
+I (8362) MusicPlayer: MP3 : rockabilly/rollerrock.17.Sound 13.mp3
+I (8368) MusicPlayer: MP3 : rockabilly/rollerrock.18.Sound 14.mp3
+I (8374) MusicPlayer: MP3 : rockabilly/rollerrock.19.n�vtelen.mp3
+I (8380) MusicPlayer: MP3 : rockabilly/rollerrock.20.Sound 15.mp3
+I (8385) MusicPlayer: MP3 : rockabilly/rollerrock.21.Sound 16.mp3
+I (8391) MusicPlayer: MP3 : rockabilly/rollerrock.22.Sound 17.mp3
+I (8397) MusicPlayer: MP3 : rockabilly/rollerrock.23.Sound 18.mp3
+I (8403) MusicPlayer: MP3 : rockabilly/rollerrock.24.Sound 19.mp3
+I (8409) MusicPlayer: MP3 : rockabilly/rollerrock.25.n�vtelen.mp3
+I (8415) MusicPlayer: MP3 : rockabilly/rollerrock.26.n�vtelen.mp3
+I (8420) MusicPlayer: MP3 : rockabilly/rollerrock.27.Sound 20.mp3
+I (8426) MusicPlayer: MP3 : rockabilly/rollerrock.28.n�vtelen.mp3
+I (8432) MusicPlayer: MP3 : rockabilly/rollerrock.29.Sound 21.mp3
+I (8438) MusicPlayer: MP3 : rockabilly/rollerrock.mp3
+I (8442) MusicPlayer: MP3 : rockabilly/Untitledroller rock.mp3
+I (8449) MusicBt: seen devices loaded: 2
+I (8452) MusicBt: seen Audio BT (BD:28:B6)
+I (8455) MusicBt: seen Fulhallgato BT (CB:85:6B)
+I (8461) EUI_Setting: Load ble_en: 0
+I (8463) EUI_Setting: Load brightness: 63
+I (8467) EUI_Setting: Load volume: 13
+I (8470) EUI_Setting: Load wifi_en: 0
+I (8474) bsp_extra_board: Setting volume: 13
+I (8478) ESP32_P4_EV: Setting LCD backlight: 63%
+I (8483) transport: Attempt connection with slave: retry[0]
+I (8487) transport: Reset slave using GPIO[54]
+I (8491) os_wrapper_esp: GPIO [54] configured
+I (8530) file_iterator: File : excellent.mp3
+I (8530) file_iterator: File : good.mp3
+I (8531) file_iterator: File : normal.mp3
+I (8531) file_iterator: File : weak.mp3
+I (8534) Game2048: Load score: 64
+I (8538) ov02c10: ISP info: 1
+I (8541) ov02c10: Detected Camera sensor PID=0x5602
+I (8639) ov02c10: write_array done,array size:227
+I (8639) ov02c10: dgain_fine 84, dgain_coarse 0, again_coarse 1
+I (8641) ov02c10: set exposure 0x37e
+I (8642) ov02c10: id=30018 is not supported
+I (8645) ov02c10: id=30016 is not supported
+I (8651) ov02c10: set exposure 0x2c7
+I (8653) ov02c10: dgain_fine a4, dgain_coarse 0, again_coarse 1
+I (8660) app_video: version: 2.0.1
+I (8661) app_video: driver:  MIPI-CSI
+I (8665) app_video: card:    MIPI-CSI
+I (8668) app_video: bus:     esp32p4:MIPI-CSI
+I (8672) app_video: width=1920 height=1080
+I (8676) Camera: Using user defined buffer
+I (8787) file_iterator: File : 1143358.jpg
+I (8789) file_iterator: File : 1143365.jpg
+I (8791) file_iterator: File : 1143439.jpg
+I (8806) main: SD card available, enabling Video Player
+I (8808) main: Screen sleep armed, idle 60000 ms
+I (8808) main_task: Returned from app_main()
+I (9607) sdio_wrapper: SDIO master: Data-Lines: 4-bit Freq(KHz)[40000 KHz]
+I (9607) sdio_wrapper: GPIOs: CLK[18] CMD[19] D0[14] D1[15] D2[16] D3[17] Slave_Reset[54]
+I (9607) H_SDIO_DRV: Starting SDIO process rx task
+I (9610) sdio_wrapper: Queues: Tx[20] Rx[20] SDIO-Rx-Mode[1]
+Name: 
+Type: SDIO
+Speed: 40.00 MHz (limit: 40.00 MHz)
+Size: 0MB
+CSD: ver=1, sector_size=0, capacity=0 read_bl_len=0
+SCR: sd_spec=0, bus_width=0
+TUPLE: DEVICE, size: 3: D9 01 FF 
+TUPLE: MANFID, size: 4
+  MANF: 0092, CARD: 6666
+TUPLE: FUNCID, size: 2: 0C 00 
+TUPLE: FUNCE, size: 4: 00 00 02 32 
+TUPLE: CONFIG, size: 5: 01 01 00 02 07 
+TUPLE: CFTABLE_ENTRY, size: 8
+  INDX: C1, Intface: 1, Default: 1, Conf-Entry-Num: 1
+  IF: 41
+  FS: 30, misc: 0, mem_space: 1, irq: 1, io_space: 0, timing: 0, power: 0
+  IR: 30, mask: 1,   IRQ: FF FF
+  LEN: FFFF
+TUPLE: END
+I (9693) sdio_wrapper: Function 0 Blocksize: 512
+I (9697) sdio_wrapper: Function 1 Blocksize: 512
+I (9701) H_SDIO_DRV: SDIO Host operating in STREAMING MODE
+I (9706) H_SDIO_DRV: generate slave intr
+I (9716) transport: Received INIT event from ESP32 peripheral
+I (9717) transport: EVENT: 12
+I (9718) transport: EVENT: 11
+I (9721) transport: capabilities: 0xd
+I (9724) transport: Features supported are:
+I (9728) transport: 	 * WLAN
+I (9731) transport: 	   - HCI over SDIO
+I (9734) transport: 	   - BLE only
+I (9737) transport: EVENT: 13
+I (9740) transport: ESP board type is : 13 
+
+I (9744) transport: Base transport is set-up
+
+I (9749) transport: Slave chip Id[12]
+I (9752) hci_stub_drv: Host BT Support: Disabled
+I (9756) H_SDIO_DRV: Received INIT event
+I (9862) bt_classic: Classic: 1 remembered device(s), last used 'JQ-BT'
+I (9863) bt_classic: Classic: the C6 coprocessor has Soft-BR
+I (9863) bt_classic: Classic: volume 142, gain 4258
+I (9867) MusicBt: BT volume 13% -> 142
+I (9871) MusicBt: seen devices loaded: 2
+I (9874) MusicBt: seen Audio BT (BD:28:B6)
+I (9878) MusicBt: seen Fulhallgato BT (CB:85:6B)
+I (9882) MusicBt: list Audio BT (BD:28:B6)
+I (9886) MusicBt: list Fulhallgato BT (CB:85:6B)
+I (9890) MusicBt: auto reconnect last pairing
+I (10735) EUI_Setting: wifi_init done
+I (11650) file_iterator: file_iterator_get_index() 0
+I (11707) bsp_extra_board: Setting volume: 13
+I (11707) bt_classic: Classic: volume 142, gain 4258
+I (11708) MusicBt: BT volume 13% -> 142
+I (11759) MusicPlayer: Music UI shown, 818 tracks, list 966
+I (14115) bt_classic: Classic: stream ready, 44100 Hz, mode 3, bitpool 35 (83 B a frame)
+I (14144) bt_classic: Classic: volume 142, gain 4258
+I (14144) MusicBt: BT volume 13% -> 142
+I (14144) MusicBt: connected JQ-BT, 44100 Hz
+I (14159) bt_classic: AVRCP watch speaker volume
+I (14175) bt_classic: AVRCP response ctype 0x09 opcode 0x00 pdu 0x50
+I (14179) bt_classic: AVRCP response ctype 0x0F opcode 0x00 pdu 0x31
+I (14179) bt_classic: AVRCP peer volume 114/127
+I (14180) bt_classic: Classic: peer volume 228, gain 20122
+I (14191) MusicBt: peer volume 228 -> 61%
+I (14191) bsp_extra_board: Setting volume: 61
+I (14194) MusicPlayer: BT remote volume 61%
+I (15152) bt_classic: AVRCP command pdu 0x10
+I (15165) bt_classic: AVRCP command pdu 0x31
+I (15169) bt_classic: AVRCP command pdu 0x31
+I (15918) MusicPlayer: Play tap, state 0
+I (15919) MusicPlayer: List follow folder 'Lobby' track 0
+I (15924) MusicPlayer: List center track 0 pos 0 window 0 rows 10
+I (15925) file_iterator: file_iterator_set_index() 0
+I (15926) bsp_extra_board: play_index(0)
+I (15930) bsp_extra_board: opening file '/sdcard/Lobby/Lobby1.mp3'
+I (15964) bsp_extra_board: Playing '/sdcard/Lobby/Lobby1.mp3'
+I (15964) MusicPlayer: Playback started
+I (15964) MusicPlayer: Track change started, index 0
+E (15984) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (15985) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (15988) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (15996) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (16001) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (16008) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (16013) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (16035) Adev_Codec: Open codec device OK
+I (16035) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (16035) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (16053) Adev_Codec: Open codec device OK
+I (19337) MusicPlayer: Shuffle folder 'Lobby', 106 tracks
+I (19337) MusicPlayer: Shuffle on
+I (23100) MusicPlayer: List center track 75 pos 75 window 70 rows 10
+I (23120) file_iterator: file_iterator_set_index() 75
+I (23120) bsp_extra_board: play_index(75)
+I (23120) bsp_extra_board: opening file '/sdcard/Lobby/Lobby71.mp3'
+I (23156) bsp_extra_board: Playing '/sdcard/Lobby/Lobby71.mp3'
+I (23156) MusicPlayer: Track change started, index 75
+I (23156) MusicPlayer: Playback started
+E (23179) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (23180) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (23183) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (23191) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (23196) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (23203) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (23208) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (23230) Adev_Codec: Open codec device OK
+I (23230) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (23230) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (23248) Adev_Codec: Open codec device OK
+I (26805) MusicPlayer: List center track 91 pos 91 window 86 rows 10
+I (26825) file_iterator: file_iterator_set_index() 91
+I (26825) bsp_extra_board: play_index(91)
+I (26826) bsp_extra_board: opening file '/sdcard/Lobby/Lobby86.mp3'
+I (26862) bsp_extra_board: Playing '/sdcard/Lobby/Lobby86.mp3'
+I (26862) MusicPlayer: Playback started
+I (26862) MusicPlayer: Track change started, index 91
+E (26882) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (26882) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (26886) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (26893) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (26899) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (26905) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (26911) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (26932) Adev_Codec: Open codec device OK
+I (26933) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (26933) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (26951) Adev_Codec: Open codec device OK
+I (35696) MusicPlayer: List center track 28 pos 28 window 23 rows 10
+I (35716) file_iterator: file_iterator_set_index() 28
+I (35716) bsp_extra_board: play_index(28)
+I (35716) bsp_extra_board: opening file '/sdcard/Lobby/Lobby29.mp3'
+I (35749) bsp_extra_board: Playing '/sdcard/Lobby/Lobby29.mp3'
+I (35749) MusicPlayer: Track change started, index 28
+I (35749) MusicPlayer: Playback started
+E (35771) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (35772) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (35776) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (35783) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (35789) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (35795) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (35801) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (35822) Adev_Codec: Open codec device OK
+I (35822) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (35822) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (35841) Adev_Codec: Open codec device OK
+I (38848) MusicPlayer: List center track 91 pos 91 window 86 rows 10
+I (38868) file_iterator: file_iterator_set_index() 91
+I (38868) bsp_extra_board: play_index(91)
+I (38868) bsp_extra_board: opening file '/sdcard/Lobby/Lobby86.mp3'
+I (38904) bsp_extra_board: Playing '/sdcard/Lobby/Lobby86.mp3'
+I (38904) MusicPlayer: Track change started, index 91
+I (38904) MusicPlayer: Playback started
+E (38927) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (38927) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (38931) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (38939) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (38944) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (38950) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (38956) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (38978) Adev_Codec: Open codec device OK
+I (38978) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (38978) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (38996) Adev_Codec: Open codec device OK
+I (42465) MusicPlayer: List center track 75 pos 75 window 70 rows 10
+I (42485) file_iterator: file_iterator_set_index() 75
+I (42485) bsp_extra_board: play_index(75)
+I (42485) bsp_extra_board: opening file '/sdcard/Lobby/Lobby71.mp3'
+I (42520) bsp_extra_board: Playing '/sdcard/Lobby/Lobby71.mp3'
+I (42520) MusicPlayer: Track change started, index 75
+I (42520) MusicPlayer: Playback started
+E (42543) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (42544) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (42547) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (42555) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (42560) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (42567) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (42572) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (42594) Adev_Codec: Open codec device OK
+I (42594) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (42594) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (42613) Adev_Codec: Open codec device OK
+I (46230) MusicPlayer: List center track 91 pos 91 window 86 rows 10
+I (46251) file_iterator: file_iterator_set_index() 91
+I (46251) bsp_extra_board: play_index(91)
+I (46251) bsp_extra_board: opening file '/sdcard/Lobby/Lobby86.mp3'
+I (46287) bsp_extra_board: Playing '/sdcard/Lobby/Lobby86.mp3'
+I (46287) MusicPlayer: Playback started
+I (46287) MusicPlayer: Track change started, index 91
+E (46306) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (46307) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+E (46310) i2s_common: i2s_channel_disable(1262): the channel has not been enabled yet
+I (46318) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (46323) I2S_IF: STD Mode 1 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (46330) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (46335) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (46357) Adev_Codec: Open codec device OK
+I (46357) I2S_IF: channel mode 0 bits:16/16 channel:2 mask:3
+I (46357) I2S_IF: STD Mode 0 bits:16/16 channel:2 sample_rate:44100 mask:3
+I (46376) Adev_Codec: Open codec device OK

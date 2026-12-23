@@ -1,0 +1,58 @@
+JC8012 zenelejatszo teljes mentes
+Datum: 2026-12-23
+Allapot: a keszuleken futo, ellenorzott lejatszo
+
+Ez a mappa a most mukodo JC8012P4 zenelejatszo teljes mentese.
+A gyari telefonos menu megmaradt. A Music Player az SD-kartya MP3 fajljait jatsza, demo dalok nelkul.
+
+Mit tud most
+- SD MP3 lista mappakkal, keresessel, keveressel, ismetlessel
+- A mappak gorgeteskor a helyukon maradnak
+- Lepteteskor a jatszott szam a lista kozepere kerul
+- Bluetooth a Music Playeren belul: parositas, utolso eszkoz megjegyzese, tavvezerlo, hangerő
+- 60 masodperc utan a kepernyo elalszik, erintesre felebred
+
+Mappak
+- forras\          a teljes fordithato projekt, Bluetooth koddal egyutt
+- firmware\        a keszulekre feltoltott kesz kepek
+- gyari\           az eredeti gyari firmware
+- hardver\         a lap rajzai es leirasai
+- eszkozok\        soros naploolvaso szkriptek
+- naplo\           az utolso sikeres indulas naploja
+
+A keszuleken futo alkalmazas
+- fajl: firmware\esp_brookesia_demo.bin
+- meret: 6379200 bajt
+- SHA256: 8E5CEF81A30E55513C65BE42C819F7F94BA9F06E0526ECF50532C387F6461008
+- flash cim: 0x10000
+
+Feltoltes
+A FELTOLTES.bat csak az alkalmazast irja fel. Az SD-kartyat nem formazza.
+A gep COM portjat a szkript elso argumentumakent add meg, peldaul:
+
+  FELTOLTES.bat COM11
+
+Ha nincs argumentum, a COM11 portot hasznalja.
+
+Forditas
+A forras a forras\ mappaban van. A Bluetooth kod relativ uton all:
+forras\third_party\esp32-p4-c6-le-audio
+
+Kornyezet: PlatformIO, pioarduino, ESP-IDF 5.5.4, kornyezet neve jc8012-factory.
+Ha a pio run Windowson megall, a mar lekonfiguralt build Ninja-val keszitheto:
+
+  ninja gen_project_binary
+
+Hardver, amihez ez a mentes tartozik
+- lap: JC8012P4A1, ESP32-P4 + ESP32-C6
+- kijelzo: JD9365, 800x1280, regi panel init
+- erintes: GSL3680
+- SD: SDMMC slot 0, /sdcard
+- hang: a lap kodekje, Helix MP3
+- Bluetooth Classic: Soft-BR az ESP32-C6-on
+
+Fontos
+- Az SD-kartyat ne formazd.
+- A gyari\ mappaban levo kep az eredeti gyari firmware.
+- A C6 Soft-BR firmware a forras\firmware\network_adapter.bin fajlban van, es az alkalmazasba is bele van epitve.
+- A Settings menu Bluetooth kapcsoloja nem a Music Player Bluetooth utja.
