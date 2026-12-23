@@ -5,6 +5,10 @@ It keeps the factory phone menu. Music Player plays MP3 files from the SD card, 
 
 The player screen itself is in Hungarian. This repository documentation is in English.
 
+![JC8012P4A1 front panel](hardver/board1.jpg)
+
+![JC8012P4A1 board](hardver/board2.jpg)
+
 ## Hardware
 
 - Board: JC8012P4A1, ESP32-P4, ESP32-C6
